@@ -1,0 +1,548 @@
+{
+  "file": "CUESTIONARIO SERVICIOS DE MANTENIMIENTO INTEGRAL (1).xlsx",
+  "description": "Schema de variables para el cuestionario de Servicios de Mantenimiento Integral",
+  "created": "2026-02-06",
+  "note": "Filas 1-4 contienen CONSIGNAS/TÍTULOS (NO EDITAR). Los campos de entrada están en columna B.",
+  "sections": [
+    {
+      "id": "header",
+      "title": "Encabezado (No editable)",
+      "description": "Información de tipo de cuestionario",
+      "rows": "1-5"
+    },
+    {
+      "id": "datos_generales",
+      "title": "Datos Generales del Relevamiento",
+      "description": "Información básica de la visita técnica",
+      "row_start": 6,
+      "row_end": 13,
+      "fields": [
+        {
+          "id": "cliente",
+          "label": "Cliente:",
+          "label_cell": "A7",
+          "data_cell": "B7",
+          "type": "text",
+          "required": true
+        },
+        {
+          "id": "planta_sitio",
+          "label": "Planta / Sitio:",
+          "label_cell": "A8",
+          "data_cell": "B8",
+          "type": "text",
+          "required": true
+        },
+        {
+          "id": "contacto",
+          "label": "Contacto:",
+          "label_cell": "A9",
+          "data_cell": "B9",
+          "type": "text",
+          "required": true
+        },
+        {
+          "id": "telefono_whatsapp",
+          "label": "Teléfono / WhatsApp:",
+          "label_cell": "A10",
+          "data_cell": "B10",
+          "type": "phone",
+          "required": false
+        },
+        {
+          "id": "fecha",
+          "label": "Fecha:",
+          "label_cell": "A11",
+          "data_cell": "B11",
+          "type": "date",
+          "required": true
+        },
+        {
+          "id": "hora",
+          "label": "Hora:",
+          "label_cell": "C11",
+          "data_cell": "D11",
+          "type": "time",
+          "required": false
+        },
+        {
+          "id": "realiza_relevamiento",
+          "label": "Realiza el relevamiento:",
+          "label_cell": "A12",
+          "data_cell": "B12",
+          "type": "text",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "razon_contacto",
+      "title": "¿Por Qué nos Contactan para Mantenimiento?",
+      "description": "Motivación del cliente para solicitar servicio de mantenimiento",
+      "row_start": 14,
+      "row_end": 22,
+      "fields": [
+        {
+          "id": "muchas_fallas_paradas",
+          "label": "Muchas fallas / paradas",
+          "label_cell": "B16",
+          "data_cell": "C16",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "falta_orden",
+          "label": "Falta de orden",
+          "label_cell": "B17",
+          "data_cell": "C17",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "dependencia_terceros",
+          "label": "Dependencia de terceros",
+          "label_cell": "B18",
+          "data_cell": "C18",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "crecimiento_planta",
+          "label": "Crecimiento de la planta",
+          "label_cell": "B19",
+          "data_cell": "C19",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "requisito_interno_auditoria",
+          "label": "Requisito interno / auditoría",
+          "label_cell": "B20",
+          "data_cell": "C20",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "otro_razon",
+          "label": "Otro",
+          "label_cell": "B21",
+          "data_cell": "C21",
+          "type": "checkbox",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "descripcion_motivo",
+      "title": "Descripción Breve del Motivo",
+      "row_start": 23,
+      "row_end": 27,
+      "fields": [
+        {
+          "id": "motivo_detalle",
+          "label": "Descripción breve del motivo:",
+          "label_cell": "A23",
+          "data_cell": "B23:G27",
+          "type": "textarea",
+          "required": false,
+          "rows": 4
+        }
+      ]
+    },
+    {
+      "id": "alcance_esperado",
+      "title": "Alcance General Esperado del Servicio",
+      "description": "Áreas que el cliente espera que cubra el mantenimiento",
+      "row_start": 28,
+      "row_end": 40,
+      "fields": [
+        {
+          "id": "cubre_electricos",
+          "label": "Eléctricos",
+          "label_cell": "B30",
+          "data_cell": "C30",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "cubre_mecanicos",
+          "label": "Mecánicos",
+          "label_cell": "B31",
+          "data_cell": "C31",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "cubre_automatizacion",
+          "label": "Control / automatización",
+          "label_cell": "B32",
+          "data_cell": "C32",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "cubre_neumatica",
+          "label": "Infraestructura",
+          "label_cell": "B33",
+          "data_cell": "C33",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "tipo_servicio_esperado_label",
+          "label": "Tipo de servicio esperado:",
+          "label_cell": "A34",
+          "type": "label",
+          "description": "Consigna"
+        },
+        {
+          "id": "tipo_servicio_preventivo",
+          "label": "Preventivo",
+          "label_cell": "B35",
+          "data_cell": "C35",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "tipo_servicio_predictivo",
+          "label": "Predictivo",
+          "label_cell": "B36",
+          "data_cell": "C36",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "tipo_servicio_correctivo",
+          "label": "Correctivo",
+          "label_cell": "B37",
+          "data_cell": "C37",
+          "type": "checkbox",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "equipos_sistemas",
+      "title": "Equipos y Sistemas Críticos Identificados",
+      "description": "Listado de equipos principales en planta",
+      "row_start": 41,
+      "row_end": 55,
+      "fields": [
+        {
+          "id": "equipos_lista",
+          "label": "¿Hay personal interno de mantenimiento?",
+          "label_cell": "A42",
+          "data_cell": "A43:G55",
+          "type": "textarea",
+          "required": false,
+          "rows": 12
+        }
+      ]
+    },
+    {
+      "id": "problemas_actuales",
+      "title": "Problemas Actuales Identificados",
+      "description": "Issues detectados durante el relevamiento",
+      "row_start": 56,
+      "row_end": 70,
+      "fields": [
+        {
+          "id": "problemas_lista",
+          "label": "Problemas que se repiten con frecuencia:",
+          "label_cell": "A69",
+          "data_cell": "A70:G72",
+          "type": "textarea",
+          "required": false,
+          "rows": 3,
+          "style": "combined"
+        }
+      ]
+    },
+    {
+      "id": "mantenimiento_correctivo_actual",
+      "type": "section",
+      "title": "Mantenimiento correctivo actual (relevamiento rápido)",
+      "title_cell": "A68",
+      "row_start": 68,
+      "row_end": 80,
+      "fields": [
+        {
+          "id": "problemas_recurrentes",
+          "label": "Problemas que se repiten con frecuencia:",
+          "label_cell": "A69",
+          "data_cell": "A70:G72",
+          "type": "textarea",
+          "required": false,
+          "rows": 3,
+          "style": "combined"
+        },
+        {
+          "id": "cuando_ocurre_falla",
+          "label": "Cuando ocurre una falla:",
+          "label_cell": "A73",
+          "type": "group",
+          "fields": [
+            {
+              "id": "falla_detiene_produccion",
+              "label": "Se detiene producción",
+              "label_cell": "B74",
+              "data_cell": "C74",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "falla_se_sigue_como_se_puede",
+              "label": "Se sigue como se puede",
+              "label_cell": "B75",
+              "data_cell": "C75",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "falla_arreglo_provisorio",
+              "label": "Se hace un arreglo provisorio",
+              "label_cell": "B76",
+              "data_cell": "C76",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "id": "tiempo_resolucion_correctivo",
+          "label": "Tiempo típico de resolución:",
+          "label_cell": "A77",
+          "type": "group",
+          "fields": [
+            {
+              "id": "tiempo_menos_1_hora",
+              "label": "Menos de 1 hora",
+              "label_cell": "B78",
+              "data_cell": "C78",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "tiempo_varias_horas",
+              "label": "Varias horas",
+              "label_cell": "B79",
+              "data_cell": "C79",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "tiempo_un_dia_o_mas",
+              "label": "Un día o más",
+              "label_cell": "B80",
+              "data_cell": "C80",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mantenimiento_preventivo_existente",
+      "type": "section",
+      "title": "Mantenimiento preventivo / predictivo existente",
+      "title_cell": "A82",
+      "row_start": 82,
+      "row_end": 93,
+      "fields": [
+        {
+          "id": "realiza_preventivo",
+          "label": "¿Se realiza algún tipo de mantenimiento preventivo?",
+          "label_cell": "A83",
+          "type": "group",
+          "fields": [
+            {
+              "id": "preventivo_informal",
+              "label": "Sí, informal",
+              "label_cell": "B84",
+              "data_cell": "C84",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "preventivo_planificado",
+              "label": "Sí, planificado",
+              "label_cell": "B85",
+              "data_cell": "C85",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "preventivo_no",
+              "label": "No ",
+              "label_cell": "B86",
+              "data_cell": "C86",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "id": "tareas_preventivas",
+          "label": "Tiempo típico de resolución:",
+          "label_cell": "A87",
+          "type": "group",
+          "fields": [
+            {
+              "id": "tarea_limpiezas",
+              "label": "Limpiezas",
+              "label_cell": "B88",
+              "data_cell": "C88",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "tarea_ajustes",
+              "label": "Ajustes",
+              "label_cell": "B89",
+              "data_cell": "C89",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "tarea_revisiones_electricas",
+              "label": "Revisiones eléctricas",
+              "label_cell": "B90",
+              "data_cell": "C90",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "tarea_lubricaciones",
+              "label": "Lubricaciones",
+              "label_cell": "B91",
+              "data_cell": "C91",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "tarea_otro",
+              "label": "Otro",
+              "label_cell": "B92",
+              "data_cell": "C92",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "id": "observaciones_preventivo",
+          "label": "Observaciones:",
+          "label_cell": "A93",
+          "data_cell": "A94:G95",
+          "type": "textarea",
+          "required": false,
+          "rows": 2,
+          "style": "combined"
+        }
+      ]
+    },
+    {
+      "id": "riesgos_seguridad",
+      "type": "section",
+      "title": "Riesgos y seguridad",
+      "title_cell": "A96",
+      "row_start": 96,
+      "row_end": 104,
+      "fields": [
+        {
+          "id": "riesgos_detectados",
+          "label": "Riesgos detectados:",
+          "label_cell": "A97",
+          "type": "group",
+          "fields": [
+            {
+              "id": "riesgo_electrico",
+              "label": "Eléctricos",
+              "label_cell": "B98",
+              "data_cell": "C98",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "riesgo_mecanico",
+              "label": "Mecánicos",
+              "label_cell": "B99",
+              "data_cell": "C99",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "riesgo_operativo",
+              "label": "Operativos",
+              "label_cell": "B100",
+              "data_cell": "C100",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "riesgo_ninguno",
+              "label": "Ninguno relevante",
+              "label_cell": "B101",
+              "data_cell": "C101",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "id": "medidas_minimas",
+          "label": "Medidas mínimas a aplicar:",
+          "label_cell": "A102",
+          "data_cell": "A103:G104",
+          "type": "textarea",
+          "required": false,
+          "rows": 2,
+          "style": "combined"
+        }
+      ]
+    },
+    {
+      "id": "modalidad_servicio",
+      "type": "section",
+      "title": "Modalidad del servicio",
+      "title_cell": "A105",
+      "row_start": 105,
+      "row_end": 109,
+      "fields": [
+        {
+          "id": "modalidad_preferida",
+          "label": "Modalidad preferida:",
+          "label_cell": "A106",
+          "type": "group",
+          "fields": [
+            {
+              "id": "modalidad_visitas_programadas",
+              "label": "Visitas programadas",
+              "label_cell": "B107",
+              "data_cell": "C107",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "modalidad_bolsa_horas",
+              "label": "Bolsa de horas",
+              "label_cell": "B108",
+              "data_cell": "C108",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "modalidad_correctivos_demanda",
+              "label": "Correctivos a demanda",
+              "label_cell": "B109",
+              "data_cell": "C109",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

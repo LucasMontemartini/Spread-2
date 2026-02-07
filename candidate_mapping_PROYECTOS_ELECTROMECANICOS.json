@@ -1,0 +1,1506 @@
+{
+  "file": "CUESTIONARIO PROYECTOS ELECTROMECÁNICOS (1).xlsx",
+  "mappings": [
+    {
+      "sheet": "Sheet1",
+      "label": "CUESTIONARIO DE DIAGNÓSTICO – PROYECTOS ELECTROMECÁNICOS",
+      "label_coord": "A1",
+      "target_coord": "B1",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Primera visita técnica / técnico–comercial",
+      "label_coord": "B2",
+      "target_coord": "C2",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "PyME industrial / alimenticia",
+      "label_coord": "B3",
+      "target_coord": "C3",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Transformar un problema electromecánico poco definido en un alcance técnico claro y cotizable, en una sola visita.",
+      "label_coord": "B4",
+      "target_coord": "C4",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Datos generales del relevamiento",
+      "label_coord": "A5",
+      "target_coord": "B5",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Cliente:",
+      "label_coord": "A6",
+      "target_coord": "B6",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Planta / Sitio:",
+      "label_coord": "A7",
+      "target_coord": "B7",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Contacto:",
+      "label_coord": "A8",
+      "target_coord": "B8",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Teléfono / WhatsApp:",
+      "label_coord": "A9",
+      "target_coord": "B9",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Fecha:",
+      "label_coord": "A10",
+      "target_coord": "B10",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Hora:",
+      "label_coord": "C10",
+      "target_coord": "D10",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Realiza el relevamiento:",
+      "label_coord": "A11",
+      "target_coord": "B11",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Descripción inicial del pedido (voz del cliente)",
+      "label_coord": "A12",
+      "target_coord": "B12",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Descripción según solicitud del cliente:",
+      "label_coord": "A13",
+      "target_coord": "B13",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Tipo de pedido (marcar lo que aplique):",
+      "label_coord": "A18",
+      "target_coord": "B18",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Falla eléctrica",
+      "label_coord": "B19",
+      "target_coord": "C19",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Falla mecánica",
+      "label_coord": "B20",
+      "target_coord": "C20",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Instalación nueva",
+      "label_coord": "B21",
+      "target_coord": "C21",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Modificación / ampliación",
+      "label_coord": "B22",
+      "target_coord": "C22",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Mejora de seguridad",
+      "label_coord": "B23",
+      "target_coord": "C23",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Impacto percibido:",
+      "label_coord": "A24",
+      "target_coord": "B24",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Producción detenida",
+      "label_coord": "B25",
+      "target_coord": "C25",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Producción reducida",
+      "label_coord": "B26",
+      "target_coord": "C26",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Riesgo de seguridad",
+      "label_coord": "B27",
+      "target_coord": "C27",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Molestia operativa",
+      "label_coord": "B28",
+      "target_coord": "C28",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Descripción del alcance según relevamiento técnico",
+      "label_coord": "A30",
+      "target_coord": "B30",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Descripción del alcance preliminar:",
+      "label_coord": "A31",
+      "target_coord": "B31",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Tipo de intervención:",
+      "label_coord": "A39",
+      "target_coord": "B39",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Identificación del sistema / equipo involucrado",
+      "label_coord": "A41",
+      "target_coord": "B41",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Línea / Sector:",
+      "label_coord": "A42",
+      "target_coord": "B42",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Equipo / Sistema:",
+      "label_coord": "A43",
+      "target_coord": "B43",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Función en el proceso:",
+      "label_coord": "A44",
+      "target_coord": "B44",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Estado actual del equipo:",
+      "label_coord": "A45",
+      "target_coord": "B45",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Operativo",
+      "label_coord": "B46",
+      "target_coord": "C46",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Operativo con fallas",
+      "label_coord": "B47",
+      "target_coord": "C47",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Fuera de servicio",
+      "label_coord": "B48",
+      "target_coord": "C48",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Inventario funcional del equipamiento involucrado",
+      "label_coord": "A49",
+      "target_coord": "B49",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Función",
+      "label_coord": "B50",
+      "target_coord": "C50",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Marca",
+      "label_coord": "D50",
+      "target_coord": "D51",
+      "target_direction": "below",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Modelo",
+      "label_coord": "E50",
+      "target_coord": "E51",
+      "target_direction": "below",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Observaciones",
+      "label_coord": "F50",
+      "target_coord": "G50",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Canalizaciones y soportes",
+      "label_coord": "A56",
+      "target_coord": "B56",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Tipo de canalización",
+      "label_coord": "A57",
+      "target_coord": "A58",
+      "target_direction": "below",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Material / Norma",
+      "label_coord": "B57",
+      "target_coord": "C57",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Ubicación / Tramo",
+      "label_coord": "D57",
+      "target_coord": "D58",
+      "target_direction": "below",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Longitud aprox. (m)",
+      "label_coord": "E57",
+      "target_coord": "E58",
+      "target_direction": "below",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Observaciones",
+      "label_coord": "F57",
+      "target_coord": "G57",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Cableados",
+      "label_coord": "A65",
+      "target_coord": "B65",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Tipo de señal / uso",
+      "label_coord": "A66",
+      "target_coord": "A67",
+      "target_direction": "below",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Tipo de cable",
+      "label_coord": "B66",
+      "target_coord": "C66",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Sección / pares",
+      "label_coord": "D66",
+      "target_coord": "D67",
+      "target_direction": "below",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Longitud aprox. (m)",
+      "label_coord": "E66",
+      "target_coord": "E67",
+      "target_direction": "below",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Observaciones",
+      "label_coord": "F66",
+      "target_coord": "G66",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Tableros eléctricos",
+      "label_coord": "A73",
+      "target_coord": "B73",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "ID tablero",
+      "label_coord": "A74",
+      "target_coord": "A75",
+      "target_direction": "below",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Tipo",
+      "label_coord": "B74",
+      "target_coord": "B75",
+      "target_direction": "below",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Uso / Sistema asociado",
+      "label_coord": "C74",
+      "target_coord": "C75",
+      "target_direction": "below",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Ubicación",
+      "label_coord": "D74",
+      "target_coord": "D75",
+      "target_direction": "below",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Dimensiones aprox.",
+      "label_coord": "E74",
+      "target_coord": "E75",
+      "target_direction": "below",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Estado (nuevo / existente)",
+      "label_coord": "F74",
+      "target_coord": "F75",
+      "target_direction": "below",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Observaciones",
+      "label_coord": "G74",
+      "target_coord": "G75",
+      "target_direction": "below",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Condiciones de entorno y operación",
+      "label_coord": "A80",
+      "target_coord": "B80",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Ambiente:",
+      "label_coord": "A81",
+      "target_coord": "B81",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Seco",
+      "label_coord": "B82",
+      "target_coord": "C82",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Húmedo",
+      "label_coord": "B83",
+      "target_coord": "C83",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Lavado frecuente",
+      "label_coord": "B84",
+      "target_coord": "C84",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Polvo / grasa",
+      "label_coord": "B85",
+      "target_coord": "C85",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Condiciones especiales:",
+      "label_coord": "A86",
+      "target_coord": "B86",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Industria alimenticia (BPM)",
+      "label_coord": "B87",
+      "target_coord": "C87",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Corrosión",
+      "label_coord": "B88",
+      "target_coord": "C88",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Vibraciones",
+      "label_coord": "B89",
+      "target_coord": "C89",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Seguridad y medios auxiliares",
+      "label_coord": "A90",
+      "target_coord": "B90",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Elementos de elevación necesarios:",
+      "label_coord": "A91",
+      "target_coord": "B91",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Andamio",
+      "label_coord": "B92",
+      "target_coord": "C92",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Tijera",
+      "label_coord": "B93",
+      "target_coord": "C93",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Cigüeña",
+      "label_coord": "B94",
+      "target_coord": "C94",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Elementos de seguridad especiales requeridos:",
+      "label_coord": "A95",
+      "target_coord": "B95",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Riesgos identificados:",
+      "label_coord": "A96",
+      "target_coord": "B96",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Eléctricos",
+      "label_coord": "B97",
+      "target_coord": "C97",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Mecánicos",
+      "label_coord": "B98",
+      "target_coord": "C98",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Operativos",
+      "label_coord": "B99",
+      "target_coord": "C99",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Otro:",
+      "label_coord": "B100",
+      "target_coord": "C100",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Condiciones de ejecución y plazos",
+      "label_coord": "A101",
+      "target_coord": "B101",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Fecha necesaria de entrega :",
+      "label_coord": "A102",
+      "target_coord": "B102",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Ventanas horarias disponibles para trabajar (marcar lo que aplique):",
+      "label_coord": "A103",
+      "target_coord": "B103",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Horario laboral estándar",
+      "label_coord": "B104",
+      "target_coord": "C104",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Fuera de horario",
+      "label_coord": "B105",
+      "target_coord": "C105",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Fines de semana",
+      "label_coord": "B106",
+      "target_coord": "C106",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Paradas programadas",
+      "label_coord": "B107",
+      "target_coord": "C107",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Restricciones operativas:",
+      "label_coord": "A108",
+      "target_coord": "B108",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "No se puede detener producción",
+      "label_coord": "B109",
+      "target_coord": "C109",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Se puede trabajar con producción parcial",
+      "label_coord": "B110",
+      "target_coord": "C110",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Se puede detener totalmente",
+      "label_coord": "B111",
+      "target_coord": "C111",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Impacto en costos:",
+      "label_coord": "A112",
+      "target_coord": "B112",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Requiere horas extra",
+      "label_coord": "B113",
+      "target_coord": "C113",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Requiere trabajos nocturnos",
+      "label_coord": "B114",
+      "target_coord": "C114",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Detalle / aclaraciones del cliente:",
+      "label_coord": "B115",
+      "target_coord": "C115",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "label": "Observaciones adicionales:",
+      "label_coord": "A117",
+      "target_coord": "B117",
+      "target_direction": "right",
+      "sample_target_value": null
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 5,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Objetivo:"
+        },
+        {
+          "col": 2,
+          "label": "Transformar un problema electromecánico poco definido en un alcance técnico claro y cotizable, en una sola visita."
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 6,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Datos generales del relevamiento"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 7,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Cliente:"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 8,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Planta / Sitio: "
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 9,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Contacto: "
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 11,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Fecha:   "
+        },
+        {
+          "col": 3,
+          "label": "Hora:"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 12,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Realiza el relevamiento: "
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 13,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Descripción inicial del pedido (voz del cliente)"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 19,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Tipo de pedido (marcar lo que aplique):"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 20,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Falla eléctrica"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 21,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Falla mecánica"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 22,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Instalación nueva"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 23,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Modificación / ampliación"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 24,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Mejora de seguridad"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 25,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Impacto percibido:"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 26,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Producción detenida"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 27,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Producción reducida"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 28,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Riesgo de seguridad"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 31,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Descripción del alcance según relevamiento técnico"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 42,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Identificación del sistema / equipo involucrado"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 43,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Línea / Sector: "
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 44,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Equipo / Sistema: "
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 45,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Función en el proceso: "
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 46,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Estado actual del equipo:"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 47,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Operativo"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 48,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Operativo con fallas"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 49,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Fuera de servicio"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 51,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Ítem"
+        },
+        {
+          "col": 2,
+          "label": "Función"
+        },
+        {
+          "col": 4,
+          "label": "Marca"
+        },
+        {
+          "col": 5,
+          "label": "Modelo"
+        },
+        {
+          "col": 6,
+          "label": "Observaciones"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 81,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Condiciones de entorno y operación"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 82,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Ambiente:"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 83,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Seco"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 84,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Húmedo"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 85,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Lavado frecuente"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 86,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Polvo / grasa"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 87,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Condiciones especiales:"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 88,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Industria alimenticia (BPM)"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 89,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Corrosión"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 90,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Vibraciones"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 91,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Seguridad y medios auxiliares"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 92,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Elementos de elevación necesarios:"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 93,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Andamio"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 94,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Tijera"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 95,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Cigüeña"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 96,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Elementos de seguridad especiales requeridos:"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 97,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Riesgos identificados:"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 98,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Eléctricos"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 99,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Mecánicos"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 100,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Operativos"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 101,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Otro:"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 102,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Condiciones de ejecución y plazos"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 103,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Fecha necesaria de entrega :"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 104,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Ventanas horarias disponibles para trabajar (marcar lo que aplique):"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 105,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Horario laboral estándar"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 106,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Fuera de horario"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 107,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Fines de semana"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 108,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Paradas programadas"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 109,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Restricciones operativas:"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 110,
+      "headers": [
+        {
+          "col": 2,
+          "label": "No se puede detener producción"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 111,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Se puede trabajar con producción parcial"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 112,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Se puede detener totalmente"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 113,
+      "headers": [
+        {
+          "col": 1,
+          "label": "Impacto en costos:"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 114,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Requiere horas extra"
+        }
+      ]
+    },
+    {
+      "sheet": "Sheet1",
+      "type": "table_candidate",
+      "row_of_table": 115,
+      "headers": [
+        {
+          "col": 2,
+          "label": "Requiere trabajos nocturnos"
+        }
+      ]
+    }
+  ]
+}

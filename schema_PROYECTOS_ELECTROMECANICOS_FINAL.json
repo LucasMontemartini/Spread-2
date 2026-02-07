@@ -1,0 +1,745 @@
+{
+  "file": "CUESTIONARIO PROYECTOS ELECTROMECÁNICOS (1).xlsx",
+  "description": "Schema definitivo de variables para el cuestionario de Proyectos Electromecánicos",
+  "created": "2026-02-06",
+  "note": "Cada sección tiene un título (section_title) centrado y celdas combinadas, seguido de sus campos.",
+  "sections": [
+    {
+      "id": "header",
+      "title": "Encabezado (No editable)",
+      "description": "Información de tipo de cuestionario - NO MODIFICAR",
+      "rows": "1-4",
+      "note": "Celdas combinadas con títulos y descripción del propósito. Ejemplo: A1='CUESTIONARIO DE DIAGNÓSTICO – PROYECTOS ELECTROMECÁNICOS'"
+    },
+    {
+      "id": "datos_generales",
+      "type": "section",
+      "title_cell": "A5:G5",
+      "row_start": 5,
+      "row_end": 17,
+      "fields": [
+        {
+          "id": "cliente",
+          "label": "Cliente:",
+          "label_cell": "A6",
+          "data_cell": "B6",
+          "type": "text",
+          "required": true,
+          "description": "Nombre de la empresa cliente"
+        },
+        {
+          "id": "planta_sitio",
+          "label": "Planta / Sitio:",
+          "label_cell": "A7",
+          "data_cell": "B7",
+          "type": "text",
+          "required": true,
+          "description": "Ubicación física de la planta o sucursal"
+        },
+        {
+          "id": "contacto",
+          "label": "Contacto:",
+          "label_cell": "A8",
+          "data_cell": "B8",
+          "type": "text",
+          "required": true,
+          "description": "Nombre de la persona de contacto"
+        },
+        {
+          "id": "telefono_whatsapp",
+          "label": "Teléfono / WhatsApp:",
+          "label_cell": "A9",
+          "data_cell": "B9",
+          "type": "phone",
+          "required": false,
+          "description": "Teléfono o WhatsApp de contacto"
+        },
+        {
+          "id": "fecha",
+          "label": "Fecha:",
+          "label_cell": "A10",
+          "data_cell": "B10",
+          "type": "date",
+          "required": true,
+          "format": "DD/MM/YYYY",
+          "description": "Fecha de la visita técnica"
+        },
+        {
+          "id": "hora",
+          "label": "Hora:",
+          "label_cell": "C10",
+          "data_cell": "D10",
+          "type": "time",
+          "required": false,
+          "description": "Hora de inicio de la visita"
+        },
+        {
+          "id": "realiza_relevamiento",
+          "label": "Realiza el relevamiento:",
+          "label_cell": "A11",
+          "data_cell": "B11",
+          "type": "text",
+          "required": false,
+          "description": "Nombre del ingeniero/técnico que realiza el relevamiento"
+        }
+      ],
+      "title": "Datos generales del relevamiento"
+    },
+    {
+      "id": "descripcion_inicial_pedido",
+      "type": "section",
+      "title_cell": "A12:G12",
+      "row_start": 12,
+      "row_end": 17,
+      "fields": [
+        {
+          "id": "descripcion_solicitud_label",
+          "label": "Descripción según solicitud del cliente:",
+          "label_cell": "A13",
+          "type": "label",
+          "description": "Consigna para la respuesta"
+        },
+        {
+          "id": "descripcion_solicitud_input",
+          "label": "Descripción según solicitud:",
+          "data_cell": "A14:G17",
+          "type": "textarea",
+          "required": true,
+          "style": "combined",
+          "rows": 4,
+          "description": "Espacio para la descripción detallada según solicitud del cliente"
+        }
+      ],
+      "title": "Descripción inicial del pedido (voz del cliente)"
+    },
+    {
+      "id": "tipo_pedido",
+      "type": "section",
+      "row_start": 18,
+      "row_end": 23,
+      "fields": [
+        {
+          "id": "label_tipo_pedido",
+          "label": "Tipo de pedido (marcar lo que aplique):",
+          "label_cell": "A18:G18",
+          "type": "label",
+          "description": "Subtítulo/Consigna"
+        },
+        {
+          "id": "falla_electrica",
+          "label": "Falla eléctrica",
+          "label_cell": "B19",
+          "data_cell": "C19",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "falla_mecanica",
+          "label": "Falla mecánica",
+          "label_cell": "B20",
+          "data_cell": "C20",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "instalacion_nueva",
+          "label": "Instalación nueva",
+          "label_cell": "B21",
+          "data_cell": "C21",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "modificacion_ampliacion",
+          "label": "Modificación / ampliación",
+          "label_cell": "B22",
+          "data_cell": "C22",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "mejora_seguridad",
+          "label": "Mejora de seguridad",
+          "label_cell": "B23",
+          "data_cell": "C23",
+          "type": "checkbox",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "impacto_percibido",
+      "type": "section",
+      "row_start": 24,
+      "row_end": 28,
+      "fields": [
+        {
+          "id": "label_impacto_percibido",
+          "label": "Impacto percibido:",
+          "label_cell": "A24:G24",
+          "type": "label",
+          "description": "Subtítulo/Consigna"
+        },
+        {
+          "id": "produccion_detenida",
+          "label": "Producción detenida",
+          "label_cell": "B25",
+          "data_cell": "C25",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "produccion_reducida",
+          "label": "Producción reducida",
+          "label_cell": "B26",
+          "data_cell": "C26",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "riesgo_seguridad",
+          "label": "Riesgo de seguridad",
+          "label_cell": "B27",
+          "data_cell": "C27",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "molestia_operativa",
+          "label": "Molestia operativa",
+          "label_cell": "B28",
+          "data_cell": "C28",
+          "type": "checkbox",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "descripcion_alcance_tecnico",
+      "type": "section",
+      "title_cell": "A30:G30",
+      "row_start": 30,
+      "row_end": 38,
+      "fields": [
+        {
+          "id": "alcance_preliminar_label",
+          "label": "Descripción del alcance preliminar:",
+          "label_cell": "A31",
+          "type": "label",
+          "description": "Consigna"
+        },
+        {
+          "id": "alcance_preliminar_input",
+          "data_cell": "A32:G38",
+          "type": "textarea",
+          "required": true,
+          "style": "combined",
+          "rows": 7,
+          "description": "Análisis técnico del alcance preliminar"
+        }
+      ],
+      "title": "Descripción del alcance según relevamiento técnico"
+    },
+    {
+      "id": "tipo_intervencion_section",
+      "type": "section",
+      "row_start": 39,
+      "row_end": 40,
+      "fields": [
+        {
+          "id": "label_tipo_intervencion_section",
+          "label": "Tipo de intervención:",
+          "label_cell": "A39:G39",
+          "type": "label",
+          "description": "Subtítulo/Consigna"
+        },
+        {
+          "id": "tipo_intervencion_input",
+          "data_cell": "A40:G40",
+          "type": "text",
+          "required": true,
+          "style": "combined",
+          "description": "Clasificación de la intervención requerida"
+        }
+      ]
+    },
+    {
+      "id": "identificacion_sistema",
+      "type": "section",
+      "title_cell": "A41:G41",
+      "row_start": 41,
+      "row_end": 48,
+      "fields": [
+        {
+          "id": "linea_sector",
+          "label": "Línea / Sector:",
+          "label_cell": "A42",
+          "data_cell": "B42",
+          "type": "text",
+          "required": true,
+          "description": "Línea de producción o sector afectado"
+        },
+        {
+          "id": "equipo_sistema",
+          "label": "Equipo / Sistema:",
+          "label_cell": "A43",
+          "data_cell": "B43",
+          "type": "text",
+          "required": true,
+          "description": "Nombre del equipo o sistema involucrado"
+        },
+        {
+          "id": "funcion_proceso",
+          "label": "Función en el proceso:",
+          "label_cell": "A44",
+          "data_cell": "B44",
+          "type": "text",
+          "required": true,
+          "description": "Qué función cumple este equipo en el proceso"
+        },
+        {
+          "id": "estado_actual",
+          "label": "Estado actual del equipo:",
+          "label_cell": "A45",
+          "data_cell": "B45",
+          "type": "dropdown",
+          "required": false,
+          "options": [
+            "Operativo",
+            "Operativo con fallas",
+            "Fuera de servicio"
+          ],
+          "description": "Estado operativo actual"
+        }
+      ],
+      "title": "Identificación del sistema / equipo involucrado"
+    },
+    {
+      "id": "inventario_equipos",
+      "type": "section",
+      "title_cell": "A49:G49",
+      "row_start": 49,
+      "row_end": 55,
+      "table": {
+        "id": "inventario",
+        "header_row": 50,
+        "data_start_row": 51,
+        "dynamic": true,
+        "allow_overflow": true,
+        "description": "Tabla de componentes identificados",
+        "columns": [
+          {
+            "id": "item_number",
+            "header": "Ítem",
+            "cell_col": "A",
+            "type": "number",
+            "required": true,
+            "auto_increment": true
+          },
+          {
+            "id": "funcion",
+            "header": "Función",
+            "cell_col": "B",
+            "type": "text",
+            "required": false
+          },
+          {
+            "id": "marca",
+            "header": "Marca",
+            "cell_col": "D",
+            "type": "text",
+            "required": false
+          },
+          {
+            "id": "modelo",
+            "header": "Modelo",
+            "cell_col": "E",
+            "type": "text",
+            "required": false
+          },
+          {
+            "id": "observaciones",
+            "header": "Observaciones",
+            "cell_col": "F:G",
+            "type": "text",
+            "required": false,
+            "style": "combined"
+          }
+        ]
+      },
+      "title": "Inventario funcional del equipamiento involucrado"
+    },
+    {
+      "id": "canalizaciones_soportes",
+      "type": "section",
+      "title_cell": "A56:G56",
+      "row_start": 56,
+      "row_end": 65,
+      "table": {
+        "id": "canalizaciones",
+        "header_row": 57,
+        "data_start_row": 58,
+        "dynamic": true,
+        "allow_overflow": true,
+        "description": "Infraestructura de tendido de conductores",
+        "columns": [
+          {
+            "id": "tipo_canalizacion",
+            "header": "Tipo de canalización",
+            "cell_col": "A",
+            "type": "text",
+            "required": false,
+            "description": "Bandeja, Tubo, Escalerilla, etc."
+          },
+          {
+            "id": "material_norma",
+            "header": "Material / Norma",
+            "cell_col": "B",
+            "type": "text",
+            "required": false
+          },
+          {
+            "id": "ubicacion_tramo",
+            "header": "Ubicación / Tramo",
+            "cell_col": "D",
+            "type": "text",
+            "required": false
+          },
+          {
+            "id": "longitud_aprox",
+            "header": "Longitud aprox. (m)",
+            "cell_col": "E",
+            "type": "number",
+            "required": false
+          },
+          {
+            "id": "observaciones",
+            "header": "Observaciones",
+            "cell_col": "F:G",
+            "type": "text",
+            "required": false,
+            "style": "combined"
+          }
+        ]
+      },
+      "title": "Canalizaciones y soportes"
+    },
+    {
+      "id": "cableados",
+      "type": "section",
+      "title_cell": "A65",
+      "row_start": 66,
+      "row_end": 73,
+      "table": {
+        "id": "cableados",
+        "header_row": 66,
+        "data_start_row": 67,
+        "dynamic": true,
+        "allow_overflow": true,
+        "description": "Tabla de cableados detectados",
+        "columns": [
+          {
+            "id": "tipo_senal",
+            "header": "Tipo de señal / uso",
+            "cell_col": "A",
+            "type": "text",
+            "required": false
+          },
+          {
+            "id": "tipo_cable",
+            "header": "Tipo de cable",
+            "cell_col": "B",
+            "type": "text",
+            "required": false
+          },
+          {
+            "id": "seccion",
+            "header": "Sección / pares",
+            "cell_col": "C",
+            "type": "text",
+            "required": false
+          },
+          {
+            "id": "longitud_m",
+            "header": "Longitud aprox. (m)",
+            "cell_col": "D",
+            "type": "number",
+            "required": false
+          },
+          {
+            "id": "observaciones",
+            "header": "Observaciones",
+            "cell_col": "E:F",
+            "type": "text",
+            "required": false,
+            "style": "combined"
+          }
+        ]
+      },
+      "title": "Cableados"
+    },
+    {
+      "id": "tableros_electricos",
+      "type": "section",
+      "title_cell": "A73",
+      "row_start": 74,
+      "row_end": 79,
+      "table": {
+        "id": "tableros",
+        "header_row": 74,
+        "data_start_row": 75,
+        "dynamic": true,
+        "allow_overflow": true,
+        "description": "Tabla de tableros eléctricos",
+        "columns": [
+          {
+            "id": "id_tablero",
+            "header": "ID tablero",
+            "cell_col": "A",
+            "type": "text",
+            "required": false
+          },
+          {
+            "id": "tipo",
+            "header": "Tipo",
+            "cell_col": "B",
+            "type": "text",
+            "required": false
+          },
+          {
+            "id": "uso_sistema",
+            "header": "Uso / Sistema asociado",
+            "cell_col": "C",
+            "type": "text",
+            "required": false
+          },
+          {
+            "id": "ubicacion",
+            "header": "Ubicación",
+            "cell_col": "D",
+            "type": "text",
+            "required": false
+          },
+          {
+            "id": "dimensiones",
+            "header": "Dimensiones aprox.",
+            "cell_col": "E",
+            "type": "text",
+            "required": false
+          },
+          {
+            "id": "estado",
+            "header": "Estado (nuevo / existente)",
+            "cell_col": "F",
+            "type": "text",
+            "required": false
+          },
+          {
+            "id": "observaciones",
+            "header": "Observaciones",
+            "cell_col": "G",
+            "type": "text",
+            "required": false
+          }
+        ]
+      },
+      "title": "Tableros eléctricos"
+    },
+    {
+      "id": "condiciones_entorno_operacion",
+      "type": "section",
+      "title_cell": "A80:G80",
+      "row_start": 80,
+      "row_end": 89,
+      "fields": [
+        {
+          "id": "ambiente_label",
+          "label": "Ambiente:",
+          "label_cell": "A81",
+          "type": "label",
+          "description": "Seleccionar condiciones ambientales"
+        },
+        {
+          "id": "ambiente_seco",
+          "label": "Seco",
+          "label_cell": "B82",
+          "data_cell": "C82",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "ambiente_humedo",
+          "label": "Húmedo",
+          "label_cell": "B83",
+          "data_cell": "C83",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "lavado_frecuente",
+          "label": "Lavado frecuente",
+          "label_cell": "B84",
+          "data_cell": "C84",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "polvo_grasa",
+          "label": "Polvo / grasa",
+          "label_cell": "B85",
+          "data_cell": "C85",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "condiciones_especiales",
+          "label": "Condiciones especiales:",
+          "label_cell": "A86",
+          "data_cell": "B87:G89",
+          "type": "textarea",
+          "required": false,
+          "rows": 3,
+          "style": "combined",
+          "description": "Detallar condiciones ambientales especiales"
+        }
+      ],
+      "title": "Condiciones de entorno y operación"
+    },
+    {
+      "id": "seguridad_medios_auxiliares",
+      "type": "section",
+      "title_cell": "A90:G90",
+      "row_start": 90,
+      "row_end": 100,
+      "fields": [
+        {
+          "id": "elementos_elevacion",
+          "label": "Elementos de elevación necesarios:",
+          "label_cell": "A91",
+          "data_cell": "B91:G94",
+          "type": "textarea",
+          "required": false,
+          "rows": 4,
+          "style": "combined",
+          "description": "Andamios, elevadores, grúas, etc."
+        },
+        {
+          "id": "elementos_seguridad_especial",
+          "label": "Elementos de seguridad especiales requeridos:",
+          "label_cell": "A95",
+          "data_cell": "B95:G96",
+          "type": "textarea",
+          "required": false,
+          "rows": 2,
+          "style": "combined",
+          "description": "Arnés, protecciones adicionales, etc."
+        },
+        {
+          "id": "riesgos_identificados",
+          "label": "Riesgos identificados:",
+          "label_cell": "A96",
+          "data_cell": "B97:G100",
+          "type": "textarea",
+          "required": false,
+          "rows": 4,
+          "style": "combined",
+          "description": "Riesgos específicos del proyecto"
+        }
+      ],
+      "title": "Seguridad y medios auxiliares"
+    },
+    {
+      "id": "condiciones_ejecucion_plazos",
+      "type": "section",
+      "title_cell": "A101:G101",
+      "row_start": 101,
+      "row_end": 116,
+      "fields": [
+        {
+          "id": "fecha_necesaria_entrega",
+          "label": "Fecha necesaria de entrega :",
+          "label_cell": "A102",
+          "data_cell": "B102",
+          "type": "date",
+          "required": false,
+          "description": "Fecha límite de entrega"
+        },
+        {
+          "id": "ventanas_horarias",
+          "label": "Ventanas horarias disponibles para trabajar (marcar lo que aplique):",
+          "label_cell": "A103",
+          "type": "label",
+          "description": "Seleccionar horarios disponibles"
+        },
+        {
+          "id": "horario_laboral_estandar",
+          "label": "Horario laboral estándar",
+          "label_cell": "B104",
+          "data_cell": "C105",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "fuera_de_horario",
+          "label": "Fuera de horario",
+          "label_cell": "B105",
+          "data_cell": "C106",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "fines_de_semana",
+          "label": "Fines de semana",
+          "label_cell": "B106",
+          "data_cell": "C107",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "restricciones_operativas",
+          "label": "Restricciones operativas:",
+          "label_cell": "A108",
+          "data_cell": "B108:G110",
+          "type": "textarea",
+          "required": false,
+          "rows": 3,
+          "style": "combined",
+          "description": "Limitaciones y restricciones operativas"
+        },
+        {
+          "id": "impacto_costos",
+          "label": "Impacto en costos:",
+          "label_cell": "A112",
+          "data_cell": "B111:G116",
+          "type": "textarea",
+          "required": false,
+          "rows": 6,
+          "style": "combined",
+          "description": "Análisis de impacto en costos y presupuesto"
+        }
+      ],
+      "title": "Condiciones de ejecución y plazos"
+    },
+    {
+      "id": "observaciones_adicionales",
+      "type": "section",
+      "title_cell": "A117:G117",
+      "row_start": 117,
+      "row_end": 122,
+      "fields": [
+        {
+          "id": "observaciones_libres",
+          "label": "Observaciones adicionales:",
+          "label_cell": "A117",
+          "data_cell": "B117:G117",
+          "type": "textarea",
+          "rows": 1,
+          "required": false,
+          "style": "combined",
+          "description": "Comentarios libres y notas adicionales"
+        }
+      ],
+      "title": "Observaciones adicionales:"
+    }
+  ]
+}

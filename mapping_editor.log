@@ -1,0 +1,22 @@
+nohup: ignoring input
+INFO:     Started server process [44683]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:46708 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46708 - "GET /static/style.css HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46722 - "GET /static/app.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46722 - "GET /mapping HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46722 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57168 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57168 - "GET /static/style.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57168 - "GET /static/app.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:57168 - "GET /mapping HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45078 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45078 - "GET /static/app.js HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:45088 - "GET /static/style.css HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:45088 - "GET /mapping HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [44683]

@@ -1,0 +1,931 @@
+{
+  "file": "CUESTIONARIO PROYECTOS ELECTROMECÁNICOS (1).xlsx",
+  "sheet": "Sheet1",
+  "max_row": 117,
+  "max_col": 7,
+  "sections": [
+    {
+      "title": "Datos generales del relevamiento",
+      "header_cell": "A5",
+      "order": 1,
+      "fields": [],
+      "row_start": 5
+    },
+    {
+      "title": "Tipo de pedido (marcar lo que aplique):",
+      "header_cell": "A18",
+      "order": 2,
+      "fields": [],
+      "row_start": 18
+    },
+    {
+      "title": "Impacto percibido:",
+      "header_cell": "A24",
+      "order": 3,
+      "fields": [],
+      "row_start": 24
+    },
+    {
+      "title": "Descripción del alcance según relevamiento técnico",
+      "header_cell": "A30",
+      "order": 4,
+      "fields": [],
+      "row_start": 30
+    },
+    {
+      "title": "Descripción del alcance preliminar:",
+      "header_cell": "A31",
+      "order": 5,
+      "fields": [],
+      "row_start": 31
+    },
+    {
+      "title": "Tipo de intervención:",
+      "header_cell": "A39",
+      "order": 6,
+      "fields": [],
+      "row_start": 39
+    },
+    {
+      "title": "Identificación del sistema / equipo involucrado",
+      "header_cell": "A41",
+      "order": 7,
+      "fields": [
+        {
+          "id": "cuestionario_de_diagnóstico_–_",
+          "label": "CUESTIONARIO DE DIAGNÓSTICO – PROYECTOS ELECTROMECÁNICOS",
+          "label_cell": "A1",
+          "data_cell": "B1",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "primera_visita_técnica___técni",
+          "label": "Primera visita técnica / técnico–comercial",
+          "label_cell": "B2",
+          "data_cell": "C2",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "pyme_industrial___alimenticia",
+          "label": "PyME industrial / alimenticia",
+          "label_cell": "B3",
+          "data_cell": "C3",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "datos_generales_del_relevamien",
+          "label": "Datos generales del relevamiento",
+          "label_cell": "A5",
+          "data_cell": "B5",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "cliente",
+          "label": "Cliente:",
+          "label_cell": "A6",
+          "data_cell": "B6",
+          "type": "text",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "planta___sitio",
+          "label": "Planta / Sitio:",
+          "label_cell": "A7",
+          "data_cell": "B7",
+          "type": "text",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "contacto",
+          "label": "Contacto:",
+          "label_cell": "A8",
+          "data_cell": "B8",
+          "type": "text",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "teléfono___whatsapp",
+          "label": "Teléfono / WhatsApp:",
+          "label_cell": "A9",
+          "data_cell": "B9",
+          "type": "phone",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "fecha",
+          "label": "Fecha:",
+          "label_cell": "A10",
+          "data_cell": "B10",
+          "type": "date",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "hora",
+          "label": "Hora:",
+          "label_cell": "C10",
+          "data_cell": "D10",
+          "type": "time",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "realiza_el_relevamiento",
+          "label": "Realiza el relevamiento:",
+          "label_cell": "A11",
+          "data_cell": "B11",
+          "type": "text",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "descripción_inicial_del_pedido",
+          "label": "Descripción inicial del pedido (voz del cliente)",
+          "label_cell": "A12",
+          "data_cell": "B12",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "descripción_según_solicitud_de",
+          "label": "Descripción según solicitud del cliente:",
+          "label_cell": "A13",
+          "data_cell": "B13",
+          "type": "text",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "tipo_de_pedido_(marcar_lo_que_",
+          "label": "Tipo de pedido (marcar lo que aplique):",
+          "label_cell": "A18",
+          "data_cell": "B18",
+          "type": "checkbox",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "falla_eléctrica",
+          "label": "Falla eléctrica",
+          "label_cell": "B19",
+          "data_cell": "C19",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "falla_mecánica",
+          "label": "Falla mecánica",
+          "label_cell": "B20",
+          "data_cell": "C20",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "instalación_nueva",
+          "label": "Instalación nueva",
+          "label_cell": "B21",
+          "data_cell": "C21",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "modificación___ampliación",
+          "label": "Modificación / ampliación",
+          "label_cell": "B22",
+          "data_cell": "C22",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "mejora_de_seguridad",
+          "label": "Mejora de seguridad",
+          "label_cell": "B23",
+          "data_cell": "C23",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "impacto_percibido",
+          "label": "Impacto percibido:",
+          "label_cell": "A24",
+          "data_cell": "B24",
+          "type": "text",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "producción_detenida",
+          "label": "Producción detenida",
+          "label_cell": "B25",
+          "data_cell": "C25",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "producción_reducida",
+          "label": "Producción reducida",
+          "label_cell": "B26",
+          "data_cell": "C26",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "riesgo_de_seguridad",
+          "label": "Riesgo de seguridad",
+          "label_cell": "B27",
+          "data_cell": "C27",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "molestia_operativa",
+          "label": "Molestia operativa",
+          "label_cell": "B28",
+          "data_cell": "C28",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "descripción_del_alcance_según_",
+          "label": "Descripción del alcance según relevamiento técnico",
+          "label_cell": "A30",
+          "data_cell": "B30",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "descripción_del_alcance_prelim",
+          "label": "Descripción del alcance preliminar:",
+          "label_cell": "A31",
+          "data_cell": "B31",
+          "type": "text",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "tipo_de_intervención",
+          "label": "Tipo de intervención:",
+          "label_cell": "A39",
+          "data_cell": "B39",
+          "type": "text",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "identificación_del_sistema___e",
+          "label": "Identificación del sistema / equipo involucrado",
+          "label_cell": "A41",
+          "data_cell": "B41",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "línea___sector",
+          "label": "Línea / Sector:",
+          "label_cell": "A42",
+          "data_cell": "B42",
+          "type": "text",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "equipo___sistema",
+          "label": "Equipo / Sistema:",
+          "label_cell": "A43",
+          "data_cell": "B43",
+          "type": "text",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "función_en_el_proceso",
+          "label": "Función en el proceso:",
+          "label_cell": "A44",
+          "data_cell": "B44",
+          "type": "text",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "estado_actual_del_equipo",
+          "label": "Estado actual del equipo:",
+          "label_cell": "A45",
+          "data_cell": "B45",
+          "type": "text",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "operativo",
+          "label": "Operativo",
+          "label_cell": "B46",
+          "data_cell": "C46",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "operativo_con_fallas",
+          "label": "Operativo con fallas",
+          "label_cell": "B47",
+          "data_cell": "C47",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "fuera_de_servicio",
+          "label": "Fuera de servicio",
+          "label_cell": "B48",
+          "data_cell": "C48",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "inventario_funcional_del_equip",
+          "label": "Inventario funcional del equipamiento involucrado",
+          "label_cell": "A49",
+          "data_cell": "B49",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "función",
+          "label": "Función",
+          "label_cell": "B50",
+          "data_cell": "C50",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "marca",
+          "label": "Marca",
+          "label_cell": "D50",
+          "data_cell": "D51",
+          "type": "text",
+          "direction": "below",
+          "required": false
+        },
+        {
+          "id": "modelo",
+          "label": "Modelo",
+          "label_cell": "E50",
+          "data_cell": "E51",
+          "type": "text",
+          "direction": "below",
+          "required": false
+        },
+        {
+          "id": "observaciones",
+          "label": "Observaciones",
+          "label_cell": "F50",
+          "data_cell": "G50",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "canalizaciones_y_soportes",
+          "label": "Canalizaciones y soportes",
+          "label_cell": "A56",
+          "data_cell": "B56",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "tipo_de_canalización",
+          "label": "Tipo de canalización",
+          "label_cell": "A57",
+          "data_cell": "A58",
+          "type": "text",
+          "direction": "below",
+          "required": false
+        },
+        {
+          "id": "material___norma",
+          "label": "Material / Norma",
+          "label_cell": "B57",
+          "data_cell": "C57",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "ubicación___tramo",
+          "label": "Ubicación / Tramo",
+          "label_cell": "D57",
+          "data_cell": "D58",
+          "type": "text",
+          "direction": "below",
+          "required": false
+        },
+        {
+          "id": "longitud_aprox._(m)",
+          "label": "Longitud aprox. (m)",
+          "label_cell": "E57",
+          "data_cell": "E58",
+          "type": "text",
+          "direction": "below",
+          "required": false
+        },
+        {
+          "id": "observaciones",
+          "label": "Observaciones",
+          "label_cell": "F57",
+          "data_cell": "G57",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "cableados",
+          "label": "Cableados",
+          "label_cell": "A65",
+          "data_cell": "B65",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "tipo_de_señal___uso",
+          "label": "Tipo de señal / uso",
+          "label_cell": "A66",
+          "data_cell": "A67",
+          "type": "text",
+          "direction": "below",
+          "required": false
+        },
+        {
+          "id": "tipo_de_cable",
+          "label": "Tipo de cable",
+          "label_cell": "B66",
+          "data_cell": "C66",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "sección___pares",
+          "label": "Sección / pares",
+          "label_cell": "D66",
+          "data_cell": "D67",
+          "type": "text",
+          "direction": "below",
+          "required": false
+        },
+        {
+          "id": "longitud_aprox._(m)",
+          "label": "Longitud aprox. (m)",
+          "label_cell": "E66",
+          "data_cell": "E67",
+          "type": "text",
+          "direction": "below",
+          "required": false
+        },
+        {
+          "id": "observaciones",
+          "label": "Observaciones",
+          "label_cell": "F66",
+          "data_cell": "G66",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "tableros_eléctricos",
+          "label": "Tableros eléctricos",
+          "label_cell": "A73",
+          "data_cell": "B73",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "id_tablero",
+          "label": "ID tablero",
+          "label_cell": "A74",
+          "data_cell": "A75",
+          "type": "text",
+          "direction": "below",
+          "required": false
+        },
+        {
+          "id": "tipo",
+          "label": "Tipo",
+          "label_cell": "B74",
+          "data_cell": "B75",
+          "type": "text",
+          "direction": "below",
+          "required": false
+        },
+        {
+          "id": "uso___sistema_asociado",
+          "label": "Uso / Sistema asociado",
+          "label_cell": "C74",
+          "data_cell": "C75",
+          "type": "text",
+          "direction": "below",
+          "required": false
+        },
+        {
+          "id": "ubicación",
+          "label": "Ubicación",
+          "label_cell": "D74",
+          "data_cell": "D75",
+          "type": "text",
+          "direction": "below",
+          "required": false
+        },
+        {
+          "id": "dimensiones_aprox.",
+          "label": "Dimensiones aprox.",
+          "label_cell": "E74",
+          "data_cell": "E75",
+          "type": "text",
+          "direction": "below",
+          "required": false
+        },
+        {
+          "id": "estado_(nuevo___existente)",
+          "label": "Estado (nuevo / existente)",
+          "label_cell": "F74",
+          "data_cell": "F75",
+          "type": "text",
+          "direction": "below",
+          "required": false
+        },
+        {
+          "id": "observaciones",
+          "label": "Observaciones",
+          "label_cell": "G74",
+          "data_cell": "G75",
+          "type": "text",
+          "direction": "below",
+          "required": false
+        },
+        {
+          "id": "condiciones_de_entorno_y_opera",
+          "label": "Condiciones de entorno y operación",
+          "label_cell": "A80",
+          "data_cell": "B80",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "ambiente",
+          "label": "Ambiente:",
+          "label_cell": "A81",
+          "data_cell": "B81",
+          "type": "text",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "seco",
+          "label": "Seco",
+          "label_cell": "B82",
+          "data_cell": "C82",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "húmedo",
+          "label": "Húmedo",
+          "label_cell": "B83",
+          "data_cell": "C83",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "lavado_frecuente",
+          "label": "Lavado frecuente",
+          "label_cell": "B84",
+          "data_cell": "C84",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "polvo___grasa",
+          "label": "Polvo / grasa",
+          "label_cell": "B85",
+          "data_cell": "C85",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "condiciones_especiales",
+          "label": "Condiciones especiales:",
+          "label_cell": "A86",
+          "data_cell": "B86",
+          "type": "text",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "industria_alimenticia_(bpm)",
+          "label": "Industria alimenticia (BPM)",
+          "label_cell": "B87",
+          "data_cell": "C87",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "corrosión",
+          "label": "Corrosión",
+          "label_cell": "B88",
+          "data_cell": "C88",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "vibraciones",
+          "label": "Vibraciones",
+          "label_cell": "B89",
+          "data_cell": "C89",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "seguridad_y_medios_auxiliares",
+          "label": "Seguridad y medios auxiliares",
+          "label_cell": "A90",
+          "data_cell": "B90",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "elementos_de_elevación_necesar",
+          "label": "Elementos de elevación necesarios:",
+          "label_cell": "A91",
+          "data_cell": "B91",
+          "type": "text",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "andamio",
+          "label": "Andamio",
+          "label_cell": "B92",
+          "data_cell": "C92",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "tijera",
+          "label": "Tijera",
+          "label_cell": "B93",
+          "data_cell": "C93",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "cigüeña",
+          "label": "Cigüeña",
+          "label_cell": "B94",
+          "data_cell": "C94",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "elementos_de_seguridad_especia",
+          "label": "Elementos de seguridad especiales requeridos:",
+          "label_cell": "A95",
+          "data_cell": "B95",
+          "type": "text",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "riesgos_identificados",
+          "label": "Riesgos identificados:",
+          "label_cell": "A96",
+          "data_cell": "B96",
+          "type": "text",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "eléctricos",
+          "label": "Eléctricos",
+          "label_cell": "B97",
+          "data_cell": "C97",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "mecánicos",
+          "label": "Mecánicos",
+          "label_cell": "B98",
+          "data_cell": "C98",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "operativos",
+          "label": "Operativos",
+          "label_cell": "B99",
+          "data_cell": "C99",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "otro",
+          "label": "Otro:",
+          "label_cell": "B100",
+          "data_cell": "C100",
+          "type": "text",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "condiciones_de_ejecución_y_pla",
+          "label": "Condiciones de ejecución y plazos",
+          "label_cell": "A101",
+          "data_cell": "B101",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "fecha_necesaria_de_entrega_",
+          "label": "Fecha necesaria de entrega :",
+          "label_cell": "A102",
+          "data_cell": "B102",
+          "type": "date",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "ventanas_horarias_disponibles_",
+          "label": "Ventanas horarias disponibles para trabajar (marcar lo que aplique):",
+          "label_cell": "A103",
+          "data_cell": "B103",
+          "type": "time",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "horario_laboral_estándar",
+          "label": "Horario laboral estándar",
+          "label_cell": "B104",
+          "data_cell": "C104",
+          "type": "time",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "fuera_de_horario",
+          "label": "Fuera de horario",
+          "label_cell": "B105",
+          "data_cell": "C105",
+          "type": "time",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "fines_de_semana",
+          "label": "Fines de semana",
+          "label_cell": "B106",
+          "data_cell": "C106",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "paradas_programadas",
+          "label": "Paradas programadas",
+          "label_cell": "B107",
+          "data_cell": "C107",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "restricciones_operativas",
+          "label": "Restricciones operativas:",
+          "label_cell": "A108",
+          "data_cell": "B108",
+          "type": "text",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "no_se_puede_detener_producción",
+          "label": "No se puede detener producción",
+          "label_cell": "B109",
+          "data_cell": "C109",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "se_puede_trabajar_con_producci",
+          "label": "Se puede trabajar con producción parcial",
+          "label_cell": "B110",
+          "data_cell": "C110",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "se_puede_detener_totalmente",
+          "label": "Se puede detener totalmente",
+          "label_cell": "B111",
+          "data_cell": "C111",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "impacto_en_costos",
+          "label": "Impacto en costos:",
+          "label_cell": "A112",
+          "data_cell": "B112",
+          "type": "text",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "requiere_horas_extra",
+          "label": "Requiere horas extra",
+          "label_cell": "B113",
+          "data_cell": "C113",
+          "type": "time",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "requiere_trabajos_nocturnos",
+          "label": "Requiere trabajos nocturnos",
+          "label_cell": "B114",
+          "data_cell": "C114",
+          "type": "text",
+          "direction": "right",
+          "required": false
+        },
+        {
+          "id": "detalle___aclaraciones_del_cli",
+          "label": "Detalle / aclaraciones del cliente:",
+          "label_cell": "B115",
+          "data_cell": "C115",
+          "type": "text",
+          "direction": "right",
+          "required": true
+        },
+        {
+          "id": "observaciones_adicionales",
+          "label": "Observaciones adicionales:",
+          "label_cell": "A117",
+          "data_cell": "B117",
+          "type": "text",
+          "direction": "right",
+          "required": true
+        }
+      ],
+      "row_start": 41
+    }
+  ]
+}

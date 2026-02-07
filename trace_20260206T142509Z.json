@@ -1,0 +1,362 @@
+{
+  "schema_file": "schema_PROYECTOS_ELECTROMECANICOS_DRAFT.json",
+  "template": "CUESTIONARIO PROYECTOS ELECTROMECÁNICOS (1).xlsx",
+  "input": "Rlevaminto seccionador Palitos 3.pdf",
+  "generated_at": "20260206T142509Z",
+  "fields": [
+    {
+      "field_id": "cliente",
+      "label": "Cliente:",
+      "data_cell": "B6",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "planta_sitio",
+      "label": "Planta / Sitio:",
+      "data_cell": "B7",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "contacto",
+      "label": "Contacto:",
+      "data_cell": "B8",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "telefono_whatsapp",
+      "label": "Teléfono / WhatsApp:",
+      "data_cell": "B9",
+      "proposed_value": "333333333333",
+      "confidence": "deduced",
+      "reason": "Found phone pattern"
+    },
+    {
+      "field_id": "fecha",
+      "label": "Fecha:",
+      "data_cell": "B10",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "hora",
+      "label": "Hora:",
+      "data_cell": "D10",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "realiza_relevamiento",
+      "label": "Realiza el relevamiento:",
+      "data_cell": "B11",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "descripcion_solicitud_label",
+      "label": "Descripción según solicitud del cliente:",
+      "data_cell": null,
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "descripcion_solicitud_input",
+      "label": "",
+      "data_cell": "A14:G17",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "falla_electrica",
+      "label": "Falla eléctrica",
+      "data_cell": "C19",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "falla_mecanica",
+      "label": "Falla mecánica",
+      "data_cell": "C20",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "instalacion_nueva",
+      "label": "Instalación nueva",
+      "data_cell": "C21",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "modificacion_ampliacion",
+      "label": "Modificación / ampliación",
+      "data_cell": "C22",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "mejora_seguridad",
+      "label": "Mejora de seguridad",
+      "data_cell": "C23",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "produccion_detenida",
+      "label": "Producción detenida",
+      "data_cell": "C25",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "produccion_reducida",
+      "label": "Producción reducida",
+      "data_cell": "C26",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "riesgo_seguridad",
+      "label": "Riesgo de seguridad",
+      "data_cell": "C27",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "molestia_operativa",
+      "label": "Molestia operativa",
+      "data_cell": "C28",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "titulo_relevamiento",
+      "label": "Descripción del alcance según relevamiento técnico",
+      "data_cell": null,
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "consigna_alcance_preliminar",
+      "label": "Descripción del alcance preliminar:",
+      "data_cell": null,
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "alcance_preliminar_data",
+      "label": "",
+      "data_cell": "A32:G38",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "tipo_intervencion_label",
+      "label": "Tipo de intervención:",
+      "data_cell": null,
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "tipo_intervencion_input",
+      "label": "",
+      "data_cell": "A40:G40",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "linea_sector",
+      "label": "Línea / Sector:",
+      "data_cell": "B42",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "equipo_sistema",
+      "label": "Equipo / Sistema:",
+      "data_cell": "B43",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "funcion_proceso",
+      "label": "Función en el proceso:",
+      "data_cell": "B44",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "estado_actual",
+      "label": "Estado actual del equipo:",
+      "data_cell": "B45",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "ambiente",
+      "label": "Ambiente:",
+      "data_cell": "B81",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "ambiente_seco",
+      "label": "Seco",
+      "data_cell": "C82",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "ambiente_humedo",
+      "label": "Húmedo",
+      "data_cell": "C83",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "lavado_frecuente",
+      "label": "Lavado frecuente",
+      "data_cell": "C84",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "polvo_grasa",
+      "label": "Polvo / grasa",
+      "data_cell": "C85",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "condiciones_especiales",
+      "label": "Condiciones especiales",
+      "data_cell": "B87",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "elementos_elevacion",
+      "label": "Elementos de elevación necesarios:",
+      "data_cell": "B91",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "elementos_seguridad_especial",
+      "label": "Elementos de seguridad especiales requeridos:",
+      "data_cell": "B95",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "riesgos_identificados",
+      "label": "Riesgos identificados:",
+      "data_cell": "B97",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "fecha_necesaria_entrega",
+      "label": "Fecha necesaria de entrega:",
+      "data_cell": "B102",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "ventanas_horarias",
+      "label": "Ventanas horarias disponibles",
+      "data_cell": "B104",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "restricciones_operativas",
+      "label": "Restricciones operativas",
+      "data_cell": "B108",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "impacto_costos",
+      "label": "Impacto en costos",
+      "data_cell": "B111",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    },
+    {
+      "field_id": "observaciones_libres",
+      "label": "Observaciones adicionales:",
+      "data_cell": "A119:G122",
+      "proposed_value": null,
+      "confidence": "pending",
+      "reason": "No match found; dejar como pendiente"
+    }
+  ],
+  "tables": [
+    {
+      "table_id": "inventario",
+      "proposed_rows": [],
+      "confidence": "pending",
+      "reason": "Auto-fill tables requiere revisión; no se insertan filas automáticamente en esta versión"
+    },
+    {
+      "table_id": "canalizaciones",
+      "proposed_rows": [],
+      "confidence": "pending",
+      "reason": "Auto-fill tables requiere revisión; no se insertan filas automáticamente en esta versión"
+    },
+    {
+      "table_id": "cableados",
+      "proposed_rows": [],
+      "confidence": "pending",
+      "reason": "Auto-fill tables requiere revisión; no se insertan filas automáticamente en esta versión"
+    },
+    {
+      "table_id": "tableros",
+      "proposed_rows": [],
+      "confidence": "pending",
+      "reason": "Auto-fill tables requiere revisión; no se insertan filas automáticamente en esta versión"
+    }
+  ]
+}

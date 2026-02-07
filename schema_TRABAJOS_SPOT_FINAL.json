@@ -1,0 +1,750 @@
+{
+  "file": "CUESTIONARIO TRABAJOS SPOT (1).xlsx",
+  "description": "Schema de variables para el cuestionario de Trabajos SPOT (Intervenciones puntuales)",
+  "created": "2026-02-06",
+  "note": "Filas 1-4 contienen CONSIGNAS/TÍTULOS (NO EDITAR). Los campos de entrada están en columna B.",
+  "sections": [
+    {
+      "id": "header",
+      "title": "Encabezado (No editable)",
+      "description": "Información de tipo de cuestionario",
+      "rows": "1-5"
+    },
+    {
+      "id": "datos_generales",
+      "title": "Datos Generales del Relevamiento",
+      "description": "Información básica de la visita técnica",
+      "row_start": 6,
+      "row_end": 13,
+      "fields": [
+        {
+          "id": "cliente",
+          "label": "Cliente:",
+          "label_cell": "A7",
+          "data_cell": "B7",
+          "type": "text",
+          "required": true
+        },
+        {
+          "id": "planta_sitio",
+          "label": "Planta / Sitio:",
+          "label_cell": "A8",
+          "data_cell": "B8",
+          "type": "text",
+          "required": true
+        },
+        {
+          "id": "contacto",
+          "label": "Contacto:",
+          "label_cell": "A9",
+          "data_cell": "B9",
+          "type": "text",
+          "required": true
+        },
+        {
+          "id": "telefono_whatsapp",
+          "label": "Teléfono / WhatsApp:",
+          "label_cell": "A10",
+          "data_cell": "B10",
+          "type": "phone",
+          "required": false
+        },
+        {
+          "id": "fecha",
+          "label": "Fecha:",
+          "label_cell": "A11",
+          "data_cell": "B11",
+          "type": "date",
+          "required": true
+        },
+        {
+          "id": "hora",
+          "label": "Hora:",
+          "label_cell": "C11",
+          "data_cell": "D11",
+          "type": "time",
+          "required": false
+        },
+        {
+          "id": "realiza_relevamiento",
+          "label": "Realiza el relevamiento:",
+          "label_cell": "A12",
+          "data_cell": "B12",
+          "type": "text",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "descripcion_inicial_pedido",
+      "title": "Descripción Inicial del Pedido (Voz del Cliente)",
+      "row_start": 14,
+      "row_end": 18,
+      "fields": [
+        {
+          "id": "descripcion_solicitud",
+          "label": "Descripción según solicitud del cliente:",
+          "label_cell": "A15",
+          "data_cell": "A16:G18",
+          "type": "textarea",
+          "required": true,
+          "rows": 3
+        }
+      ]
+    },
+    {
+      "id": "tipo_pedido_spot",
+      "title": "Tipo de Pedido SPOT (Marcar lo que Aplique)",
+      "description": "Categoría del problema a resolver",
+      "row_start": 19,
+      "row_end": 26,
+      "fields": [
+        {
+          "id": "se_corto_luz",
+          "label": "Se cortó la luz",
+          "label_cell": "B20",
+          "data_cell": "C20",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "no_arranca_equipo",
+          "label": "No arranca un equipo",
+          "label_cell": "B21",
+          "data_cell": "C21",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "salta_proteccion",
+          "label": "Salta protección / térmica / disyuntor",
+          "label_cell": "B22",
+          "data_cell": "C22",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "sensor_no_responde",
+          "label": "Sensor / señal que no responde",
+          "label_cell": "B23",
+          "data_cell": "C23",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "cable_conexion_danada",
+          "label": "Cable / conexión dañada",
+          "label_cell": "B24",
+          "data_cell": "C24",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "otro_spot",
+          "label": "Otro",
+          "label_cell": "B25",
+          "data_cell": "C25",
+          "type": "checkbox",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "descripcion_otro",
+      "title": "Descripción de Otro (Si aplica)",
+      "row_start": 26,
+      "row_end": 27,
+      "fields": [
+        {
+          "id": "descripcion_otro_detalle",
+          "label": "Descripción de otro:",
+          "label_cell": "A26",
+          "data_cell": "B26",
+          "type": "text",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "urgencia_impacto",
+      "title": "Urgencia e Impacto Real",
+      "description": "Nivel de urgencia y criticidad",
+      "row_start": 28,
+      "row_end": 35,
+      "fields": [
+        {
+          "id": "nivel_urgencia",
+          "label": "Nivel de urgencia:",
+          "label_cell": "A29",
+          "data_cell": "B29",
+          "type": "text",
+          "required": false
+        },
+        {
+          "id": "inmediato_produccion_detenida",
+          "label": "Inmediato (producción detenida)",
+          "label_cell": "B30",
+          "data_cell": "C30",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "urgente_hoy",
+          "label": "Alto (riesgo de parada)",
+          "label_cell": "B31",
+          "data_cell": "C31",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "importante_esta_semana",
+          "label": "Medio (se puede operar parcialmente)",
+          "label_cell": "B32",
+          "data_cell": "C32",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "normal_proximas_semanas",
+          "label": "Bajo (mejora / preventivo informal)",
+          "label_cell": "B33",
+          "data_cell": "C33",
+          "type": "checkbox",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "que_paso_antes",
+      "type": "section",
+      "title": "Qué pasó antes del problema",
+      "title_cell": "A60",
+      "row_start": 60,
+      "row_end": 69,
+      "fields": [
+        {
+          "id": "evento_previo",
+          "label": "Evento previo identificado:",
+          "label_cell": "A61",
+          "type": "group",
+          "fields": [
+            {
+              "id": "evento_corte_energia",
+              "label": "Corte de energía",
+              "label_cell": "B62",
+              "data_cell": "C62",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "evento_mantenimiento",
+              "label": "Trabajo de mantenimiento",
+              "label_cell": "B63",
+              "data_cell": "C63",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "evento_cambio_equipo",
+              "label": "Cambio de equipo",
+              "label_cell": "B64",
+              "data_cell": "C64",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "evento_limpieza",
+              "label": "Limpieza / lavado",
+              "label_cell": "B65",
+              "data_cell": "C65",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "evento_no_sabe",
+              "label": "No se sabe",
+              "label_cell": "B66",
+              "data_cell": "C66",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "id": "descripcion_preliminar",
+          "label": "Descripción preliminar:",
+          "label_cell": "A67",
+          "data_cell": "A68:G69",
+          "type": "textarea",
+          "required": false,
+          "rows": 2,
+          "style": "combined"
+        }
+      ]
+    },
+    {
+      "id": "diagnostico_tecnico_preliminar",
+      "type": "section",
+      "title": "Diagnóstico técnico preliminar",
+      "title_cell": "A70",
+      "row_start": 70,
+      "row_end": 74,
+      "fields": [
+        {
+          "id": "causa_probable",
+          "label": "Causa probable (Hipótesis de causa, no solución definitiva):",
+          "label_cell": "A71",
+          "data_cell": "A72:G74",
+          "type": "textarea",
+          "required": false,
+          "rows": 3,
+          "style": "combined"
+        }
+      ]
+    },
+    {
+      "id": "tipo_intervencion_requerida",
+      "type": "section",
+      "title": "Tipo de intervención requerida:",
+      "title_cell": "A75",
+      "row_start": 75,
+      "row_end": 80,
+      "fields": [
+        {
+          "id": "tipo_intervencion",
+          "label": "Tipo de intervención requerida:",
+          "label_cell": "A75",
+          "type": "group",
+          "fields": [
+            {
+              "id": "intervencion_ajuste_reconexion",
+              "label": "Ajuste / reconexión",
+              "label_cell": "B76",
+              "data_cell": "C76",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "intervencion_reemplazo",
+              "label": "Reemplazo puntual",
+              "label_cell": "B77",
+              "data_cell": "C77",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "intervencion_reparacion_menor",
+              "label": "Reparación menor",
+              "label_cell": "B78",
+              "data_cell": "C78",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "intervencion_correccion_electrica",
+              "label": "Corrección eléctrica básica",
+              "label_cell": "B79",
+              "data_cell": "C79",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "intervencion_confirmar",
+              "label": "A confirmar",
+              "label_cell": "B80",
+              "data_cell": "C80",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "resultado_esperado",
+      "type": "section",
+      "title": "Resultado esperado del trabajo SPOT",
+      "title_cell": "A82",
+      "row_start": 82,
+      "row_end": 87,
+      "fields": [
+        {
+          "id": "resultado_esperado_detalle",
+          "label": "Resultado esperado:",
+          "label_cell": "A83",
+          "data_cell": "A84:G87",
+          "type": "textarea",
+          "required": false,
+          "rows": 4,
+          "style": "combined"
+        }
+      ]
+    },
+    {
+      "id": "aclaraciones_cliente",
+      "type": "section",
+      "title": "El cliente entiende que:",
+      "title_cell": "A88",
+      "row_start": 88,
+      "row_end": 91,
+      "fields": [
+        {
+          "id": "cliente_entiende",
+          "label": "El cliente entiende que:",
+          "label_cell": "A88",
+          "type": "group",
+          "fields": [
+            {
+              "id": "cliente_solucion_puntual",
+              "label": "Es una solución puntual",
+              "label_cell": "B89",
+              "data_cell": "C89",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "cliente_no_mejoras",
+              "label": "No incluye mejoras estructurales",
+              "label_cell": "B90",
+              "data_cell": "C90",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "cliente_proyecto_posterior",
+              "label": "Puede requerir un proyecto posterior",
+              "label_cell": "B91",
+              "data_cell": "C91",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "riesgos_seguridad",
+      "type": "section",
+      "title": "Riesgos y seguridad",
+      "title_cell": "A93",
+      "row_start": 93,
+      "row_end": 101,
+      "fields": [
+        {
+          "id": "riesgos_detectados",
+          "label": "Riesgos detectados:",
+          "label_cell": "A94",
+          "type": "group",
+          "fields": [
+            {
+              "id": "riesgo_electrico",
+              "label": "Eléctricos",
+              "label_cell": "B95",
+              "data_cell": "C95",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "riesgo_mecanico",
+              "label": "Mecánicos",
+              "label_cell": "B96",
+              "data_cell": "C96",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "riesgo_operativo",
+              "label": "Operativos",
+              "label_cell": "B97",
+              "data_cell": "C97",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "riesgo_ninguno",
+              "label": "Ninguno relevante",
+              "label_cell": "B98",
+              "data_cell": "C98",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "id": "medidas_minimas",
+          "label": "Medidas mínimas a aplicar:",
+          "label_cell": "A99",
+          "data_cell": "A100:G101",
+          "type": "textarea",
+          "required": false,
+          "rows": 2,
+          "style": "combined"
+        }
+      ]
+    },
+    {
+      "id": "condiciones_entorno",
+      "type": "section",
+      "title": "Condiciones de entorno y operación",
+      "title_cell": "A102",
+      "row_start": 102,
+      "row_end": 111,
+      "fields": [
+        {
+          "id": "ambiente",
+          "label": "Ambiente:",
+          "label_cell": "A103",
+          "type": "group",
+          "fields": [
+            {
+              "id": "ambiente_seco",
+              "label": "Seco",
+              "label_cell": "B104",
+              "data_cell": "C104",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "ambiente_humedo",
+              "label": "Húmedo",
+              "label_cell": "B105",
+              "data_cell": "C105",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "ambiente_lavado",
+              "label": "Lavado frecuente",
+              "label_cell": "B106",
+              "data_cell": "C106",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "ambiente_polvo",
+              "label": "Polvo / grasa",
+              "label_cell": "B107",
+              "data_cell": "C107",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "id": "condiciones_especiales",
+          "label": "Condiciones especiales:",
+          "label_cell": "A108",
+          "type": "group",
+          "fields": [
+            {
+              "id": "cond_bpm",
+              "label": "Industria alimenticia (BPM)",
+              "label_cell": "B109",
+              "data_cell": "C109",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "cond_corrosion",
+              "label": "Corrosión",
+              "label_cell": "B110",
+              "data_cell": "C110",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "cond_vibraciones",
+              "label": "Vibraciones",
+              "label_cell": "B111",
+              "data_cell": "C111",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medios_auxiliares",
+      "type": "section",
+      "title": "Medios auxiliares",
+      "title_cell": "A112",
+      "row_start": 112,
+      "row_end": 117,
+      "fields": [
+        {
+          "id": "elementos_elevacion",
+          "label": "Elementos de elevación necesarios:",
+          "label_cell": "A113",
+          "type": "group",
+          "fields": [
+            {
+              "id": "elevacion_andamio",
+              "label": "Andamio",
+              "label_cell": "B114",
+              "data_cell": "C114",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "elevacion_tijera",
+              "label": "Tijera",
+              "label_cell": "B115",
+              "data_cell": "C115",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "elevacion_ciguena",
+              "label": "Cigüeña",
+              "label_cell": "B116",
+              "data_cell": "C116",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "id": "elementos_seguridad",
+          "label": "Elementos de seguridad especiales requeridos:",
+          "label_cell": "A117",
+          "data_cell": "B117",
+          "type": "text",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "condiciones_ejecucion",
+      "type": "section",
+      "title": "Condiciones de ejecución y plazos",
+      "title_cell": "A119",
+      "row_start": 119,
+      "row_end": 135,
+      "fields": [
+        {
+          "id": "fecha_entrega",
+          "label": "Fecha necesaria de entrega :",
+          "label_cell": "A120",
+          "data_cell": "B120",
+          "type": "date",
+          "required": false
+        },
+        {
+          "id": "ventanas_horarias",
+          "label": "Ventanas horarias disponibles para trabajar (marcar lo que aplique):",
+          "label_cell": "A121",
+          "type": "group",
+          "fields": [
+            {
+              "id": "horario_laboral_estandar",
+              "label": "Horario laboral estándar",
+              "label_cell": "B122",
+              "data_cell": "C122",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "fuera_de_horario",
+              "label": "Fuera de horario",
+              "label_cell": "B123",
+              "data_cell": "C123",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "fines_de_semana",
+              "label": "Fines de semana",
+              "label_cell": "B124",
+              "data_cell": "C124",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "paradas_programadas",
+              "label": "Paradas programadas",
+              "label_cell": "B125",
+              "data_cell": "C125",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "id": "restricciones_operativas",
+          "label": "Restricciones operativas:",
+          "label_cell": "A126",
+          "type": "group",
+          "fields": [
+            {
+              "id": "no_detener_produccion",
+              "label": "No se puede detener producción",
+              "label_cell": "B127",
+              "data_cell": "C127",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "produccion_parcial",
+              "label": "Se puede trabajar con producción parcial",
+              "label_cell": "B128",
+              "data_cell": "C128",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "detener_totalmente",
+              "label": "Se puede detener totalmente",
+              "label_cell": "B129",
+              "data_cell": "C129",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "id": "impacto_costos",
+          "label": "Impacto en costos:",
+          "label_cell": "A130",
+          "type": "group",
+          "fields": [
+            {
+              "id": "requiere_horas_extra",
+              "label": "Requiere horas extra",
+              "label_cell": "B131",
+              "data_cell": "C131",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "requiere_trabajos_nocturnos",
+              "label": "Requiere trabajos nocturnos",
+              "label_cell": "B132",
+              "data_cell": "C132",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "id": "detalle_cliente",
+          "label": "Detalle / aclaraciones del cliente:",
+          "label_cell": "B133",
+          "data_cell": "A134:G134",
+          "type": "textarea",
+          "required": false,
+          "rows": 1,
+          "style": "combined"
+        },
+        {
+          "id": "observaciones_adicionales",
+          "label": "Observaciones adicionales:",
+          "label_cell": "A135",
+          "data_cell": "B135",
+          "type": "text",
+          "required": false
+        }
+      ]
+    }
+  ]
+}

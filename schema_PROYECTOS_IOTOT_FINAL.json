@@ -1,0 +1,908 @@
+{
+  "file": "CUESTIONARIO PROYECTOS IT–OT (1).xlsx",
+  "description": "Schema de variables para el cuestionario de Proyectos IT–OT (Automatización y Control Industrial)",
+  "created": "2026-02-06",
+  "note": "Filas 1-5 contienen CONSIGNAS/TÍTULOS (NO EDITAR). Los campos de entrada están en columna B (derecha del label) o filas siguientes.",
+  "sections": [
+    {
+      "id": "header",
+      "type": "header",
+      "title": "CUESTIONARIO DE DIAGNÓSTICO – PROYECTOS IT–OT",
+      "description": "Información de tipo de cuestionario",
+      "rows": "1-5",
+      "note": "Uso, tipo de cliente, objetivo del cuestionario"
+    },
+    {
+      "id": "datos_generales",
+      "type": "section",
+      "title": "Datos generales del relevamiento",
+      "title_cell": "A6:G6",
+      "description": "Información básica de la visita técnica",
+      "row_start": 6,
+      "row_end": 13,
+      "fields": [
+        {
+          "id": "cliente",
+          "label": "Cliente:",
+          "label_cell": "A7",
+          "data_cell": "B7",
+          "type": "text",
+          "required": true,
+          "description": "Nombre de la empresa cliente"
+        },
+        {
+          "id": "planta_sitio",
+          "label": "Planta / Sitio:",
+          "label_cell": "A8",
+          "data_cell": "B8",
+          "type": "text",
+          "required": true,
+          "description": "Ubicación física de la planta o sucursal"
+        },
+        {
+          "id": "contacto",
+          "label": "Contacto:",
+          "label_cell": "A9",
+          "data_cell": "B9",
+          "type": "text",
+          "required": true,
+          "description": "Nombre de la persona de contacto"
+        },
+        {
+          "id": "telefono_whatsapp",
+          "label": "Teléfono / WhatsApp:",
+          "label_cell": "A10",
+          "data_cell": "B10",
+          "type": "phone",
+          "required": false
+        },
+        {
+          "id": "fecha",
+          "label": "Fecha:",
+          "label_cell": "A11",
+          "data_cell": "B11",
+          "type": "date",
+          "format": "DD/MM/YYYY",
+          "required": true
+        },
+        {
+          "id": "hora",
+          "label": "Hora:",
+          "label_cell": "C11",
+          "data_cell": "D11",
+          "type": "time",
+          "required": false
+        },
+        {
+          "id": "realiza_relevamiento",
+          "label": "Realiza el relevamiento:",
+          "label_cell": "A12",
+          "data_cell": "B12",
+          "type": "text",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "descripcion_inicial_pedido",
+      "type": "section",
+      "title": "Descripción inicial del pedido (voz del cliente)",
+      "title_cell": "A14:G14",
+      "row_start": 14,
+      "row_end": 18,
+      "fields": [
+        {
+          "id": "descripcion_solicitud",
+          "label": "Descripción según solicitud del cliente:",
+          "label_cell": "A15",
+          "data_cell": "A16:G18",
+          "type": "textarea",
+          "required": true,
+          "rows": 3,
+          "style": "combined"
+        }
+      ]
+    },
+    {
+      "id": "tipo_pedido_iot",
+      "type": "section",
+      "title": "Tipo de pedido (marcar lo que aplique):",
+      "title_cell": "A19:G19",
+      "row_start": 19,
+      "row_end": 24,
+      "fields": [
+        {
+          "id": "no_arranca_no_responde",
+          "label": "No arranca / no responde",
+          "label_cell": "B20",
+          "data_cell": "C20",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "funciona_mal_intermitente",
+          "label": "Funciona mal / intermitente",
+          "label_cell": "B21",
+          "data_cell": "C21",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "perdida_datos_comunicacion",
+          "label": "Pérdida de datos / comunicación",
+          "label_cell": "B22",
+          "data_cell": "C22",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "modificacion_ampliacion",
+          "label": "Necesidad de modificación / ampliación",
+          "label_cell": "B23",
+          "data_cell": "C23",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "nadie_sabe_como_funciona",
+          "label": "Nadie sabe cómo funciona",
+          "label_cell": "B24",
+          "data_cell": "C24",
+          "type": "checkbox",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "impacto_operacion",
+      "type": "section",
+      "title": "Impacto en la operación:",
+      "title_cell": "A25:G25",
+      "row_start": 25,
+      "row_end": 29,
+      "fields": [
+        {
+          "id": "detiene_produccion",
+          "label": "Detiene producción",
+          "label_cell": "B26",
+          "data_cell": "C26",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "afecta_calidad",
+          "label": "Afecta calidad",
+          "label_cell": "B27",
+          "data_cell": "C27",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "reduce_productividad",
+          "label": "Reduce productividad",
+          "label_cell": "B28",
+          "data_cell": "C28",
+          "type": "checkbox",
+          "required": false
+        },
+        {
+          "id": "riesgo_operativo",
+          "label": "Riesgo operativo",
+          "label_cell": "B29",
+          "data_cell": "C29",
+          "type": "checkbox",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "alcance_tecnico",
+      "type": "section",
+      "title": "Descripción del alcance según relevamiento técnico",
+      "title_cell": "A31",
+      "row_start": 30,
+      "row_end": 41,
+      "fields": [
+        {
+          "id": "alcance_preliminar",
+          "label": "Descripción del alcance preliminar:",
+          "label_cell": "A32",
+          "data_cell": "A32:G37",
+          "type": "textarea",
+          "required": true,
+          "rows": 6,
+          "style": "combined"
+        },
+        {
+          "id": "tipo_intervencion",
+          "label": "Tipo de intervención:",
+          "label_cell": "A38",
+          "data_cell": "A39:G41",
+          "type": "textarea",
+          "required": true,
+          "rows": 3,
+          "style": "combined"
+        }
+      ]
+    },
+    {
+      "id": "identificacion_sistema",
+      "type": "section",
+      "title": "Identificación del sistema / equipo involucrado",
+      "title_cell": "A43",
+      "row_start": 42,
+      "row_end": 50,
+      "fields": [
+        {
+          "id": "linea_sector",
+          "label": "Identificación del sistema / equipo involucrado",
+          "label_cell": "A43",
+          "data_cell": "B43",
+          "type": "text",
+          "required": true
+        },
+        {
+          "id": "equipo_sistema",
+          "label": "Proceso / Línea: ",
+          "label_cell": "A44",
+          "data_cell": "B44",
+          "type": "text",
+          "required": true
+        },
+        {
+          "id": "funcion_en_proceso",
+          "label": "Sistema afectado: ",
+          "label_cell": "A45",
+          "data_cell": "B45",
+          "type": "text",
+          "required": true
+        },
+        {
+          "id": "tipo_sistema",
+          "label": "Tipo de sistema (marcar lo que aplique):",
+          "label_cell": "A46",
+          "type": "group",
+          "required": false,
+          "fields": [
+            {
+              "id": "tipo_sistema_plc",
+              "label": "PLC",
+              "label_cell": "B47",
+              "data_cell": "C47",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "tipo_sistema_hmi",
+              "label": "HMI",
+              "label_cell": "B48",
+              "data_cell": "C48",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "tipo_sistema_scada",
+              "label": "SCADA",
+              "label_cell": "B49",
+              "data_cell": "C49",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "tipo_sistema_variadores",
+              "label": "Variadores / drives",
+              "label_cell": "B50",
+              "data_cell": "C50",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "tipo_sistema_sensores",
+              "label": "Sensores / actuadores",
+              "label_cell": "B51",
+              "data_cell": "C51",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "tipo_sistema_red",
+              "label": "Red industrial / comunicaciones",
+              "label_cell": "B52",
+              "data_cell": "C52",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "id": "estado_actual",
+          "label": "Estado actual del sistema:",
+          "label_cell": "A53",
+          "type": "group",
+          "required": false,
+          "fields": [
+            {
+              "id": "estado_operativo",
+              "label": "Operativo",
+              "label_cell": "B54",
+              "data_cell": "C54",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "estado_operativo_fallas",
+              "label": "Operativo con fallas",
+              "label_cell": "B55",
+              "data_cell": "C55",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "estado_fuera_servicio",
+              "label": "Fuera de servicio",
+              "label_cell": "B56",
+              "data_cell": "C56",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "necesidades_mejora",
+      "type": "section",
+      "title": "Necesidades de mejora y procesos de control",
+      "title_cell": "A60",
+      "row_start": 52,
+      "row_end": 75,
+      "fields": [
+        {
+          "id": "cliente_necesita",
+          "label": "Además de resolver el problema, el cliente necesita:",
+          "label_cell": "A61",
+          "type": "group",
+          "fields": [
+            {
+              "id": "mayor_confiabilidad",
+              "label": "Mayor confiabilidad",
+              "label_cell": "B62",
+              "data_cell": "C62",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "mejor_control_proceso",
+              "label": "Mejor control del proceso",
+              "label_cell": "B63",
+              "data_cell": "C63",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "registro_monitoreo",
+              "label": "Registro / monitoreo",
+              "label_cell": "B64",
+              "data_cell": "C64",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "estandarizar_operacion",
+              "label": "Estandarizar la operación",
+              "label_cell": "B65",
+              "data_cell": "C65",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "id": "disenar_mejorar_procesos",
+          "label": "¿Se requiere diseñar o mejorar procesos de control?",
+          "label_cell": "A66",
+          "type": "group",
+          "fields": [
+            {
+              "id": "electricos",
+              "label": "Eléctricos",
+              "label_cell": "B60",
+              "data_cell": "C60",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "mecanicos",
+              "label": "Mecánicos",
+              "label_cell": "B61",
+              "data_cell": "C61",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "de_proceso",
+              "label": "Mayor confiabilidad",
+              "label_cell": "B62",
+              "data_cell": "C62",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "id": "descripcion_preliminar",
+          "label": "Descripción preliminar:",
+          "label_cell": "A70",
+          "data_cell": "A65:G75",
+          "type": "textarea",
+          "required": false,
+          "rows": 10,
+          "style": "combined"
+        }
+      ]
+    },
+    {
+      "id": "arquitectura_existente",
+      "type": "section",
+      "title": "Arquitectura existente (lo que hay hoy)",
+      "title_cell": "A73",
+      "row_start": 76,
+      "row_end": 95,
+      "table": {
+        "id": "arquitectura_table",
+        "header_row": 77,
+        "data_start_row": 78,
+        "dynamic": true,
+        "allow_overflow": true,
+        "description": "Tabla de elementos y equipos de la arquitectura existente",
+        "columns": [
+          {
+            "id": "elemento",
+            "header": "Elemento",
+            "cell_col": "A",
+            "type": "text",
+            "required": true
+          },
+          {
+            "id": "marca",
+            "header": "Marca",
+            "cell_col": "B",
+            "type": "text",
+            "required": false
+          },
+          {
+            "id": "modelo",
+            "header": "Modelo",
+            "cell_col": "C",
+            "type": "text",
+            "required": false
+          },
+          {
+            "id": "funcion",
+            "header": "Función",
+            "cell_col": "D",
+            "type": "text",
+            "required": false
+          },
+          {
+            "id": "ubicacion",
+            "header": "Ubicación",
+            "cell_col": "E",
+            "type": "text",
+            "required": false
+          },
+          {
+            "id": "observaciones",
+            "header": "Observaciones",
+            "cell_col": "F:G",
+            "type": "text",
+            "required": false,
+            "style": "combined"
+          }
+        ]
+      }
+    },
+    {
+      "id": "software_logica_acceso",
+      "type": "section",
+      "title": "Software, lógica y acceso",
+      "title_cell": "A81",
+      "row_start": 96,
+      "row_end": 120,
+      "fields": [
+        {
+          "id": "conoce_programa_logica",
+          "label": "¿Se conoce el programa / lógica?",
+          "label_cell": "A82",
+          "type": "group",
+          "fields": [
+            {
+              "id": "programa_si",
+              "label": "Medio (cobre/fibra/wifi)",
+              "label_cell": "B98",
+              "data_cell": "C98",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "programa_parcial",
+              "label": "Parcial",
+              "label_cell": "B84",
+              "data_cell": "C84",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "programa_no",
+              "label": "No",
+              "label_cell": "B100",
+              "data_cell": "C100",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "id": "existe_backup_programa",
+          "label": "¿Existe backup del programa?",
+          "label_cell": "A86",
+          "type": "group",
+          "fields": [
+            {
+              "id": "backup_si",
+              "label": "Si",
+              "label_cell": "B102",
+              "data_cell": "C102",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "backup_no",
+              "label": "No",
+              "label_cell": "B103",
+              "data_cell": "C103",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "backup_no_sabe",
+              "label": "No sabe",
+              "label_cell": "B89",
+              "data_cell": "C89",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "id": "accesos_disponibles",
+          "label": "Accesos disponibles:",
+          "label_cell": "A90",
+          "type": "group",
+          "fields": [
+            {
+              "id": "software_original",
+              "label": "Software original",
+              "label_cell": "B91",
+              "data_cell": "C91",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "licencias",
+              "label": "Licencias",
+              "label_cell": "B92",
+              "data_cell": "C92",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "passwords",
+              "label": "Passwords",
+              "label_cell": "B93",
+              "data_cell": "C93",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "ninguno",
+              "label": "Ninguno",
+              "label_cell": "B94",
+              "data_cell": "C94",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "id": "observaciones_software",
+          "label": "Observaciones sobre software / lógica:",
+          "label_cell": "A95",
+          "data_cell": "A111:G120",
+          "type": "textarea",
+          "required": false,
+          "rows": 10,
+          "style": "combined"
+        }
+      ]
+    },
+    {
+      "id": "comunicaciones_redes",
+      "type": "section",
+      "title": "Comunicaciones y redes (si aplica)",
+      "title_cell": "A97",
+      "row_start": 121,
+      "row_end": 135,
+      "table": {
+        "id": "comunicaciones_table",
+        "header_row": 122,
+        "data_start_row": 123,
+        "dynamic": true,
+        "columns": [
+          {
+            "id": "red_protocolo",
+            "header": "Red / Protocolo",
+            "cell_col": "A",
+            "type": "text"
+          },
+          {
+            "id": "medio_fisico",
+            "header": "Medio (cobre/fibra/inalámbrico)",
+            "cell_col": "B",
+            "type": "text"
+          },
+          {
+            "id": "equipos_conectados",
+            "header": "Equipos conectados",
+            "cell_col": "C",
+            "type": "text"
+          },
+          {
+            "id": "estado_observaciones",
+            "header": "Estado / Observaciones",
+            "cell_col": "D:G",
+            "type": "text",
+            "style": "combined"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cambios_recientes",
+      "type": "section",
+      "title": "Cambios recientes y antecedentes",
+      "title_cell": "A106",
+      "row_start": 136,
+      "row_end": 160,
+      "fields": [
+        {
+          "id": "hubo_cambios_antes",
+          "label": "¿Hubo cambios antes de que aparezca el problema?",
+          "label_cell": "A107",
+          "type": "group",
+          "fields": [
+            {
+              "id": "cambios_electricos",
+              "label": "Eléctricos",
+              "label_cell": "B138",
+              "data_cell": "C138",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "cambios_mecanicos",
+              "label": "Mecánicos",
+              "label_cell": "B139",
+              "data_cell": "C139",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "cambios_proceso",
+              "label": "De proceso",
+              "label_cell": "B140",
+              "data_cell": "C140",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "cambios_programacion",
+              "label": "De programación",
+              "label_cell": "B111",
+              "data_cell": "C111",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "cambios_personal",
+              "label": "De personal",
+              "label_cell": "B112",
+              "data_cell": "C112",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "cambios_ninguno",
+              "label": "Ninguno conocido",
+              "label_cell": "B113",
+              "data_cell": "C113",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "id": "descripcion_cambios",
+          "label": "Descripción:",
+          "label_cell": "A114",
+          "data_cell": "A145:G160",
+          "type": "textarea",
+          "required": false,
+          "rows": 15,
+          "style": "combined"
+        }
+      ]
+    },
+    {
+      "id": "condiciones_entorno",
+      "type": "section",
+      "title": "Condiciones de entorno y operación",
+      "title_cell": "A117",
+      "row_start": 151,
+      "row_end": 160,
+      "fields": [
+        {
+          "id": "ambiente",
+          "label": "Ambiente:",
+          "label_cell": "A118",
+          "data_cell": "B152",
+          "type": "dropdown",
+          "options": [
+            "Seco",
+            "Húmedo",
+            "Lavado frecuente",
+            "Polvo / grasa"
+          ],
+          "required": false
+        },
+        {
+          "id": "condiciones_especiales",
+          "label": "Condiciones especiales:",
+          "label_cell": "A123",
+          "data_cell": "A155:G160",
+          "type": "textarea",
+          "required": false,
+          "rows": 5,
+          "style": "combined"
+        }
+      ]
+    },
+    {
+      "id": "seguridad_medios",
+      "type": "section",
+      "title": "Seguridad y medios auxiliares",
+      "title_cell": "A127",
+      "row_start": 161,
+      "row_end": 175,
+      "fields": [
+        {
+          "id": "elementos_elevacion",
+          "label": "Elementos de elevación necesarios:",
+          "label_cell": "A128",
+          "data_cell": "B128",
+          "type": "text",
+          "required": false
+        },
+        {
+          "id": "elementos_seguridad",
+          "label": "Elementos de seguridad especiales requeridos:",
+          "label_cell": "A132",
+          "data_cell": "B132",
+          "type": "text",
+          "required": false
+        },
+        {
+          "id": "riesgos_identificados",
+          "label": "Riesgos identificados:",
+          "label_cell": "A133",
+          "data_cell": "A134:G141",
+          "type": "textarea",
+          "required": false,
+          "rows": 8,
+          "style": "combined"
+        }
+      ]
+    },
+    {
+      "id": "condiciones_ejecucion",
+      "type": "section",
+      "title": "Condiciones de ejecución y plazos",
+      "title_cell": "A138",
+      "row_start": 176,
+      "row_end": 190,
+      "fields": [
+        {
+          "id": "fecha_entrega",
+          "label": "Fecha necesaria de entrega :",
+          "label_cell": "A139",
+          "data_cell": "B139",
+          "type": "date",
+          "required": false
+        },
+        {
+          "id": "ventanas_horarias",
+          "label": "Ventanas horarias disponibles para trabajar (marcar lo que aplique):",
+          "label_cell": "A140",
+          "type": "group",
+          "required": false,
+          "rows": 5,
+          "style": "combined",
+          "fields": [
+            {
+              "id": "horario_laboral_estandar",
+              "label": "Horario laboral estándar",
+              "label_cell": "B141",
+              "data_cell": "C141",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "fuera_de_horario",
+              "label": "Fuera de horario",
+              "label_cell": "B142",
+              "data_cell": "C142",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "fines_de_semana",
+              "label": "Fines de semana",
+              "label_cell": "B143",
+              "data_cell": "C143",
+              "type": "checkbox",
+              "required": false
+            },
+            {
+              "id": "paradas_programadas",
+              "label": "Paradas programadas",
+              "label_cell": "B144",
+              "data_cell": "C144",
+              "type": "checkbox",
+              "required": false
+            }
+          ]
+        },
+        {
+          "id": "restricciones_operativas",
+          "label": "Restricciones operativas:",
+          "label_cell": "A145",
+          "data_cell": "A146:G147",
+          "type": "textarea",
+          "required": false,
+          "rows": 2,
+          "style": "combined"
+        }
+      ]
+    },
+    {
+      "id": "observaciones",
+      "type": "section",
+      "title": "Observaciones adicionales:",
+      "title_cell": "A154",
+      "row_start": 191,
+      "row_end": 205,
+      "fields": [
+        {
+          "id": "observaciones_libres",
+          "label": "Observaciones adicionales:",
+          "label_cell": "A154",
+          "data_cell": "A155:G166",
+          "type": "textarea",
+          "required": false,
+          "rows": 12,
+          "style": "combined"
+        }
+      ]
+    }
+  ]
+}

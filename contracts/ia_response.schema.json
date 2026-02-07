@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "IA Extraction Response",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["fields", "tables"],
+  "properties": {
+    "fields": {
+      "type": "array",
+      "items": {"$ref": "#/definitions/fieldExtraction"}
+    },
+    "tables": {
+      "type": "array",
+      "items": {"$ref": "#/definitions/tableExtraction"}
+    },
+    "reasoning": {"type": "string"},
+    "warnings": {
+      "type": "array",
+      "items": {"type": "string"}
+    }
+  },
+  "definitions": {
+    "fieldExtraction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["field_id", "proposed_value", "confidence", "reason"],
+      "properties": {
+        "field_id": {"type": "string"},
+        "label": {"type": "string"},
+        "data_cell": {"type": ["string", "null"]},
+        "proposed_value": {},
+        "confidence": {
+          "type": "string",
+          "enum": ["high", "medium", "low", "pending", "deduced", "estimated"]
+        },
+        "reason": {"type": "string"},
+        "raw_context": {"type": ["string", "null"]}
+      }
+    },
+    "tableExtraction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["table_id", "rows"],
+      "properties": {
+        "table_id": {"type": "string"},
+        "rows": {
+          "type": "array",
+          "items": {"$ref": "#/definitions/tableRow"}
+        }
+      }
+    },
+    "tableRow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["row_index", "columns"],
+      "properties": {
+        "row_index": {"type": "integer", "minimum": 0},
+        "columns": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "confidence": {
+          "type": "string",
+          "enum": ["high", "medium", "low", "pending", "deduced", "estimated"]
+        },
+        "reason": {"type": "string"}
+      }
+    }
+  }
+}

@@ -1,0 +1,3148 @@
+{
+  "CUESTIONARIO PROYECTOS IT–OT (1).xlsx": {
+    "sheets": [
+      {
+        "title": "Sheet1",
+        "max_row": 161,
+        "max_col": 16384,
+        "labels_with_adj_empty": [
+          {
+            "label": "CUESTIONARIO DE DIAGNÓSTICO – PROYECTOS IT–OT",
+            "coord": "A1",
+            "right": null,
+            "below": "Uso:"
+          },
+          {
+            "label": "Primera visita técnica / técnico–comercial",
+            "coord": "B2",
+            "right": null,
+            "below": "PyME industrial / alimenticia"
+          },
+          {
+            "label": "PyME industrial / alimenticia",
+            "coord": "B3",
+            "right": null,
+            "below": "Traducir un problema de automatización, control o comunicaciones poco definido en un alcance técnico claro y cotizable, en una sola visita."
+          },
+          {
+            "label": "Objetivo:",
+            "coord": "A4",
+            "right": "Traducir un problema de automatización, control o comunicaciones poco definido en un alcance técnico claro y cotizable, en una sola visita.",
+            "below": null
+          },
+          {
+            "label": "Traducir un problema de automatización, control o comunicaciones poco definido en un alcance técnico claro y cotizable, en una sola visita.",
+            "coord": "B4",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Datos generales del relevamiento",
+            "coord": "A6",
+            "right": null,
+            "below": "Cliente:"
+          },
+          {
+            "label": "Cliente:",
+            "coord": "A7",
+            "right": null,
+            "below": "Planta / Sitio: "
+          },
+          {
+            "label": "Planta / Sitio:",
+            "coord": "A8",
+            "right": null,
+            "below": "Contacto: "
+          },
+          {
+            "label": "Contacto:",
+            "coord": "A9",
+            "right": null,
+            "below": "Teléfono / WhatsApp: "
+          },
+          {
+            "label": "Teléfono / WhatsApp:",
+            "coord": "A10",
+            "right": null,
+            "below": "Fecha:   "
+          },
+          {
+            "label": "Fecha:",
+            "coord": "A11",
+            "right": null,
+            "below": "Realiza el relevamiento: "
+          },
+          {
+            "label": "Hora:",
+            "coord": "C11",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Realiza el relevamiento:",
+            "coord": "A12",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Descripción inicial del pedido (voz del cliente)",
+            "coord": "A14",
+            "right": null,
+            "below": "Descripción según solicitud del cliente:"
+          },
+          {
+            "label": "Descripción según solicitud del cliente:",
+            "coord": "A15",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Tipo de pedido (marcar lo que aplique):",
+            "coord": "A19",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "No arranca / no responde",
+            "coord": "B20",
+            "right": null,
+            "below": "Funciona mal / intermitente"
+          },
+          {
+            "label": "Funciona mal / intermitente",
+            "coord": "B21",
+            "right": null,
+            "below": "Pérdida de datos / comunicación"
+          },
+          {
+            "label": "Pérdida de datos / comunicación",
+            "coord": "B22",
+            "right": null,
+            "below": "Necesidad de modificación / ampliación"
+          },
+          {
+            "label": "Necesidad de modificación / ampliación",
+            "coord": "B23",
+            "right": null,
+            "below": "Nadie sabe cómo funciona"
+          },
+          {
+            "label": "Nadie sabe cómo funciona",
+            "coord": "B24",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Impacto en la operación:",
+            "coord": "A25",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Detiene producción",
+            "coord": "B26",
+            "right": null,
+            "below": "Afecta calidad"
+          },
+          {
+            "label": "Afecta calidad",
+            "coord": "B27",
+            "right": null,
+            "below": "Reduce productividad"
+          },
+          {
+            "label": "Reduce productividad",
+            "coord": "B28",
+            "right": null,
+            "below": "Riesgo operativo"
+          },
+          {
+            "label": "Riesgo operativo",
+            "coord": "B29",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Descripción del alcance según relevamiento técnico",
+            "coord": "A31",
+            "right": null,
+            "below": "Descripción del alcance preliminar:"
+          },
+          {
+            "label": "Descripción del alcance preliminar:",
+            "coord": "A32",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Tipo de intervención:",
+            "coord": "A38",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Identificación del sistema / equipo involucrado",
+            "coord": "A43",
+            "right": null,
+            "below": "Proceso / Línea: "
+          },
+          {
+            "label": "Proceso / Línea:",
+            "coord": "A44",
+            "right": null,
+            "below": "Sistema afectado: "
+          },
+          {
+            "label": "Sistema afectado:",
+            "coord": "A45",
+            "right": null,
+            "below": "Tipo de sistema (marcar lo que aplique):"
+          },
+          {
+            "label": "Tipo de sistema (marcar lo que aplique):",
+            "coord": "A46",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "PLC",
+            "coord": "B47",
+            "right": null,
+            "below": "HMI"
+          },
+          {
+            "label": "HMI",
+            "coord": "B48",
+            "right": null,
+            "below": "SCADA"
+          },
+          {
+            "label": "SCADA",
+            "coord": "B49",
+            "right": null,
+            "below": "Variadores / drives"
+          },
+          {
+            "label": "Variadores / drives",
+            "coord": "B50",
+            "right": null,
+            "below": "Sensores / actuadores"
+          },
+          {
+            "label": "Sensores / actuadores",
+            "coord": "B51",
+            "right": null,
+            "below": "Red industrial / comunicaciones"
+          },
+          {
+            "label": "Red industrial / comunicaciones",
+            "coord": "B52",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Estado actual del sistema:",
+            "coord": "A53",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Operativo",
+            "coord": "B54",
+            "right": null,
+            "below": "Operativo con fallas"
+          },
+          {
+            "label": "Operativo con fallas",
+            "coord": "B55",
+            "right": null,
+            "below": "Fuera de servicio"
+          },
+          {
+            "label": "Fuera de servicio",
+            "coord": "B56",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Necesidades de mejora y procesos de control",
+            "coord": "A60",
+            "right": null,
+            "below": "Además de resolver el problema, el cliente necesita:"
+          },
+          {
+            "label": "Además de resolver el problema, el cliente necesita:",
+            "coord": "A61",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Mayor confiabilidad",
+            "coord": "B62",
+            "right": null,
+            "below": "Mejor control del proceso"
+          },
+          {
+            "label": "Mejor control del proceso",
+            "coord": "B63",
+            "right": null,
+            "below": "Registro / monitoreo"
+          },
+          {
+            "label": "Registro / monitoreo",
+            "coord": "B64",
+            "right": null,
+            "below": "Estandarizar la operación"
+          },
+          {
+            "label": "Estandarizar la operación",
+            "coord": "B65",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "¿Se requiere diseñar o mejorar procesos de control?",
+            "coord": "A66",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Eléctricos",
+            "coord": "B67",
+            "right": null,
+            "below": "Mecánicos"
+          },
+          {
+            "label": "Mecánicos",
+            "coord": "B68",
+            "right": null,
+            "below": "De proceso"
+          },
+          {
+            "label": "De proceso",
+            "coord": "B69",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Descripción preliminar:",
+            "coord": "A70",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Arquitectura existente (lo que hay hoy)",
+            "coord": "A73",
+            "right": null,
+            "below": "Elemento"
+          },
+          {
+            "label": "Elemento",
+            "coord": "A74",
+            "right": "Marca",
+            "below": null
+          },
+          {
+            "label": "Marca",
+            "coord": "B74",
+            "right": "Modelo",
+            "below": null
+          },
+          {
+            "label": "Modelo",
+            "coord": "C74",
+            "right": "Función",
+            "below": null
+          },
+          {
+            "label": "Función",
+            "coord": "D74",
+            "right": "Ubicación",
+            "below": null
+          },
+          {
+            "label": "Ubicación",
+            "coord": "E74",
+            "right": "Observaciones",
+            "below": null
+          },
+          {
+            "label": "Observaciones",
+            "coord": "F74",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Software, lógica y acceso",
+            "coord": "A81",
+            "right": null,
+            "below": "¿Se conoce el programa / lógica?"
+          },
+          {
+            "label": "¿Se conoce el programa / lógica?",
+            "coord": "A82",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Sí",
+            "coord": "B83",
+            "right": null,
+            "below": "Parcial"
+          },
+          {
+            "label": "Parcial",
+            "coord": "B84",
+            "right": null,
+            "below": "No"
+          },
+          {
+            "label": "No",
+            "coord": "B85",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "¿Existe backup del programa?",
+            "coord": "A86",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Sí",
+            "coord": "B87",
+            "right": null,
+            "below": "No"
+          },
+          {
+            "label": "No",
+            "coord": "B88",
+            "right": null,
+            "below": "No sabe"
+          },
+          {
+            "label": "No sabe",
+            "coord": "B89",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Accesos disponibles:",
+            "coord": "A90",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Software original",
+            "coord": "B91",
+            "right": null,
+            "below": "Licencias"
+          },
+          {
+            "label": "Licencias",
+            "coord": "B92",
+            "right": null,
+            "below": "Passwords"
+          },
+          {
+            "label": "Passwords",
+            "coord": "B93",
+            "right": null,
+            "below": "Ninguno"
+          },
+          {
+            "label": "Ninguno",
+            "coord": "B94",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Observaciones sobre software / lógica:",
+            "coord": "A95",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Comunicaciones y redes (si aplica)",
+            "coord": "A97",
+            "right": null,
+            "below": "Red / Protocolo"
+          },
+          {
+            "label": "Red / Protocolo",
+            "coord": "A98",
+            "right": "Medio (cobre/fibra/wifi)",
+            "below": null
+          },
+          {
+            "label": "Medio (cobre/fibra/wifi)",
+            "coord": "B98",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Equipos conectados",
+            "coord": "D98",
+            "right": "Estado",
+            "below": null
+          },
+          {
+            "label": "Estado",
+            "coord": "E98",
+            "right": "Observaciones",
+            "below": null
+          },
+          {
+            "label": "Observaciones",
+            "coord": "F98",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Cambios recientes y antecedentes",
+            "coord": "A106",
+            "right": null,
+            "below": "¿Hubo cambios antes de que aparezca el problema?"
+          },
+          {
+            "label": "¿Hubo cambios antes de que aparezca el problema?",
+            "coord": "A107",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Eléctricos",
+            "coord": "B108",
+            "right": null,
+            "below": "Mecánicos"
+          },
+          {
+            "label": "Mecánicos",
+            "coord": "B109",
+            "right": null,
+            "below": "De proceso"
+          },
+          {
+            "label": "De proceso",
+            "coord": "B110",
+            "right": null,
+            "below": "De programación"
+          },
+          {
+            "label": "De programación",
+            "coord": "B111",
+            "right": null,
+            "below": "De personal"
+          },
+          {
+            "label": "De personal",
+            "coord": "B112",
+            "right": null,
+            "below": "Ninguno conocido"
+          },
+          {
+            "label": "Ninguno conocido",
+            "coord": "B113",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Descripción:",
+            "coord": "A114",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Condiciones de entorno y operación",
+            "coord": "A117",
+            "right": null,
+            "below": "Ambiente:"
+          },
+          {
+            "label": "Ambiente:",
+            "coord": "A118",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Seco",
+            "coord": "B119",
+            "right": null,
+            "below": "Húmedo"
+          },
+          {
+            "label": "Húmedo",
+            "coord": "B120",
+            "right": null,
+            "below": "Lavado frecuente"
+          },
+          {
+            "label": "Lavado frecuente",
+            "coord": "B121",
+            "right": null,
+            "below": "Polvo / grasa"
+          },
+          {
+            "label": "Polvo / grasa",
+            "coord": "B122",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Condiciones especiales:",
+            "coord": "A123",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Industria alimenticia (BPM)",
+            "coord": "B124",
+            "right": null,
+            "below": "Corrosión"
+          },
+          {
+            "label": "Corrosión",
+            "coord": "B125",
+            "right": null,
+            "below": "Vibraciones"
+          },
+          {
+            "label": "Vibraciones",
+            "coord": "B126",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Seguridad y medios auxiliares",
+            "coord": "A127",
+            "right": null,
+            "below": "Elementos de elevación necesarios:"
+          },
+          {
+            "label": "Elementos de elevación necesarios:",
+            "coord": "A128",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Andamio",
+            "coord": "B129",
+            "right": null,
+            "below": "Tijera"
+          },
+          {
+            "label": "Tijera",
+            "coord": "B130",
+            "right": null,
+            "below": "Cigüeña"
+          },
+          {
+            "label": "Cigüeña",
+            "coord": "B131",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Elementos de seguridad especiales requeridos:",
+            "coord": "A132",
+            "right": null,
+            "below": "Riesgos identificados:"
+          },
+          {
+            "label": "Riesgos identificados:",
+            "coord": "A133",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Eléctricos",
+            "coord": "B134",
+            "right": null,
+            "below": "Mecánicos"
+          },
+          {
+            "label": "Mecánicos",
+            "coord": "B135",
+            "right": null,
+            "below": "Operativos"
+          },
+          {
+            "label": "Operativos",
+            "coord": "B136",
+            "right": null,
+            "below": "Otro:"
+          },
+          {
+            "label": "Otro:",
+            "coord": "B137",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Condiciones de ejecución y plazos",
+            "coord": "A138",
+            "right": null,
+            "below": "Fecha necesaria de entrega :"
+          },
+          {
+            "label": "Fecha necesaria de entrega :",
+            "coord": "A139",
+            "right": null,
+            "below": "Ventanas horarias disponibles para trabajar (marcar lo que aplique):"
+          },
+          {
+            "label": "Ventanas horarias disponibles para trabajar (marcar lo que aplique):",
+            "coord": "A140",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Horario laboral estándar",
+            "coord": "B141",
+            "right": null,
+            "below": "Fuera de horario"
+          },
+          {
+            "label": "Fuera de horario",
+            "coord": "B142",
+            "right": null,
+            "below": "Fines de semana"
+          },
+          {
+            "label": "Fines de semana",
+            "coord": "B143",
+            "right": null,
+            "below": "Paradas programadas"
+          },
+          {
+            "label": "Paradas programadas",
+            "coord": "B144",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Restricciones operativas:",
+            "coord": "A145",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "No se puede detener producción",
+            "coord": "B146",
+            "right": null,
+            "below": "Se puede trabajar con producción parcial"
+          },
+          {
+            "label": "Se puede trabajar con producción parcial",
+            "coord": "B147",
+            "right": null,
+            "below": "Se puede detener totalmente"
+          },
+          {
+            "label": "Se puede detener totalmente",
+            "coord": "B148",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Impacto en costos:",
+            "coord": "A149",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Requiere horas extra",
+            "coord": "B150",
+            "right": null,
+            "below": "Requiere trabajos nocturnos"
+          },
+          {
+            "label": "Requiere trabajos nocturnos",
+            "coord": "B151",
+            "right": null,
+            "below": "Detalle / aclaraciones del cliente:"
+          },
+          {
+            "label": "Detalle / aclaraciones del cliente:",
+            "coord": "B152",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Observaciones adicionales:",
+            "coord": "A154",
+            "right": null,
+            "below": null
+          }
+        ],
+        "tables": [],
+        "merged_ranges": [
+          "B91:C91",
+          "B100:C100",
+          "F103:G103",
+          "B141:C141",
+          "B22:C22",
+          "B93:C93",
+          "F84:G84",
+          "B102:C102",
+          "A117:G117",
+          "B21:C21",
+          "B151:C151",
+          "F86:G86",
+          "B67:C67",
+          "B101:C101",
+          "F79:G79",
+          "B69:C69",
+          "B112:C112",
+          "F96:G96",
+          "B49:C49",
+          "B55:C55",
+          "B24:C24",
+          "B64:C64",
+          "B104:C104",
+          "B51:C51",
+          "F98:G98",
+          "B63:C63",
+          "B26:C26",
+          "B129:C129",
+          "F99:G99",
+          "B131:C131",
+          "B27:C27",
+          "F74:G74",
+          "F83:G83",
+          "B130:C130",
+          "F76:G76",
+          "F85:G85",
+          "F94:G94",
+          "A138:G138",
+          "B119:C119",
+          "F75:G75",
+          "A1:G1",
+          "B29:C29",
+          "B103:C103",
+          "B84:C84",
+          "B142:C142",
+          "B89:C89",
+          "B144:C144",
+          "A14:G14",
+          "B54:C54",
+          "A97:G97",
+          "B125:C125",
+          "E137:G137",
+          "A106:G106",
+          "B134:C134",
+          "B121:C121",
+          "B122:C122",
+          "A43:G43",
+          "B56:C56",
+          "B96:C96",
+          "B52:C52",
+          "B120:C120",
+          "B98:C98",
+          "A60:G60",
+          "B88:C88",
+          "F101:G101",
+          "B148:C148",
+          "F100:G100",
+          "A6:G6",
+          "B146:C146",
+          "B28:C28",
+          "B99:C99",
+          "B108:C108",
+          "F102:G102",
+          "B83:C83",
+          "B143:C143",
+          "B92:C92",
+          "F77:G77",
+          "B124:C124",
+          "B20:C20",
+          "B85:C85",
+          "B94:C94",
+          "B126:C126",
+          "B135:C135",
+          "B109:C109",
+          "B47:C47",
+          "B62:C62",
+          "F78:G78",
+          "B150:C150",
+          "A81:G81",
+          "B152:C152",
+          "B48:C48",
+          "A127:G127",
+          "F95:G95",
+          "A31:G31",
+          "F104:G104",
+          "B136:C136",
+          "B111:C111",
+          "B23:C23",
+          "A73:G73",
+          "B87:C87",
+          "B147:C147",
+          "B137:C137",
+          "B65:C65",
+          "B68:C68",
+          "F82:G82",
+          "B50:C50",
+          "B110:C110",
+          "B113:C113"
+        ]
+      }
+    ]
+  },
+  "CUESTIONARIO PROYECTOS ELECTROMECÁNICOS (1).xlsx": {
+    "sheets": [
+      {
+        "title": "Sheet1",
+        "max_row": 117,
+        "max_col": 7,
+        "labels_with_adj_empty": [
+          {
+            "label": "CUESTIONARIO DE DIAGNÓSTICO – PROYECTOS ELECTROMECÁNICOS",
+            "coord": "A1",
+            "right": null,
+            "below": "Uso:"
+          },
+          {
+            "label": "Primera visita técnica / técnico–comercial",
+            "coord": "B2",
+            "right": null,
+            "below": "PyME industrial / alimenticia"
+          },
+          {
+            "label": "PyME industrial / alimenticia",
+            "coord": "B3",
+            "right": null,
+            "below": "Transformar un problema electromecánico poco definido en un alcance técnico claro y cotizable, en una sola visita."
+          },
+          {
+            "label": "Transformar un problema electromecánico poco definido en un alcance técnico claro y cotizable, en una sola visita.",
+            "coord": "B4",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Datos generales del relevamiento",
+            "coord": "A5",
+            "right": null,
+            "below": "Cliente:"
+          },
+          {
+            "label": "Cliente:",
+            "coord": "A6",
+            "right": null,
+            "below": "Planta / Sitio: "
+          },
+          {
+            "label": "Planta / Sitio:",
+            "coord": "A7",
+            "right": null,
+            "below": "Contacto: "
+          },
+          {
+            "label": "Contacto:",
+            "coord": "A8",
+            "right": null,
+            "below": "Teléfono / WhatsApp: "
+          },
+          {
+            "label": "Teléfono / WhatsApp:",
+            "coord": "A9",
+            "right": null,
+            "below": "Fecha:   "
+          },
+          {
+            "label": "Fecha:",
+            "coord": "A10",
+            "right": null,
+            "below": "Realiza el relevamiento: "
+          },
+          {
+            "label": "Hora:",
+            "coord": "C10",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Realiza el relevamiento:",
+            "coord": "A11",
+            "right": null,
+            "below": "Descripción inicial del pedido (voz del cliente)"
+          },
+          {
+            "label": "Descripción inicial del pedido (voz del cliente)",
+            "coord": "A12",
+            "right": null,
+            "below": "Descripción según solicitud del cliente:"
+          },
+          {
+            "label": "Descripción según solicitud del cliente:",
+            "coord": "A13",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Tipo de pedido (marcar lo que aplique):",
+            "coord": "A18",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Falla eléctrica",
+            "coord": "B19",
+            "right": null,
+            "below": "Falla mecánica"
+          },
+          {
+            "label": "Falla mecánica",
+            "coord": "B20",
+            "right": null,
+            "below": "Instalación nueva"
+          },
+          {
+            "label": "Instalación nueva",
+            "coord": "B21",
+            "right": null,
+            "below": "Modificación / ampliación"
+          },
+          {
+            "label": "Modificación / ampliación",
+            "coord": "B22",
+            "right": null,
+            "below": "Mejora de seguridad"
+          },
+          {
+            "label": "Mejora de seguridad",
+            "coord": "B23",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Impacto percibido:",
+            "coord": "A24",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Producción detenida",
+            "coord": "B25",
+            "right": null,
+            "below": "Producción reducida"
+          },
+          {
+            "label": "Producción reducida",
+            "coord": "B26",
+            "right": null,
+            "below": "Riesgo de seguridad"
+          },
+          {
+            "label": "Riesgo de seguridad",
+            "coord": "B27",
+            "right": null,
+            "below": "Molestia operativa"
+          },
+          {
+            "label": "Molestia operativa",
+            "coord": "B28",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Descripción del alcance según relevamiento técnico",
+            "coord": "A30",
+            "right": null,
+            "below": "Descripción del alcance preliminar:"
+          },
+          {
+            "label": "Descripción del alcance preliminar:",
+            "coord": "A31",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Tipo de intervención:",
+            "coord": "A39",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Identificación del sistema / equipo involucrado",
+            "coord": "A41",
+            "right": null,
+            "below": "Línea / Sector: "
+          },
+          {
+            "label": "Línea / Sector:",
+            "coord": "A42",
+            "right": null,
+            "below": "Equipo / Sistema: "
+          },
+          {
+            "label": "Equipo / Sistema:",
+            "coord": "A43",
+            "right": null,
+            "below": "Función en el proceso: "
+          },
+          {
+            "label": "Función en el proceso:",
+            "coord": "A44",
+            "right": null,
+            "below": "Estado actual del equipo:"
+          },
+          {
+            "label": "Estado actual del equipo:",
+            "coord": "A45",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Operativo",
+            "coord": "B46",
+            "right": null,
+            "below": "Operativo con fallas"
+          },
+          {
+            "label": "Operativo con fallas",
+            "coord": "B47",
+            "right": null,
+            "below": "Fuera de servicio"
+          },
+          {
+            "label": "Fuera de servicio",
+            "coord": "B48",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Inventario funcional del equipamiento involucrado",
+            "coord": "A49",
+            "right": null,
+            "below": "Ítem"
+          },
+          {
+            "label": "Función",
+            "coord": "B50",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Marca",
+            "coord": "D50",
+            "right": "Modelo",
+            "below": null
+          },
+          {
+            "label": "Modelo",
+            "coord": "E50",
+            "right": "Observaciones",
+            "below": null
+          },
+          {
+            "label": "Observaciones",
+            "coord": "F50",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Canalizaciones y soportes",
+            "coord": "A56",
+            "right": null,
+            "below": "Tipo de canalización"
+          },
+          {
+            "label": "Tipo de canalización",
+            "coord": "A57",
+            "right": "Material / Norma",
+            "below": null
+          },
+          {
+            "label": "Material / Norma",
+            "coord": "B57",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Ubicación / Tramo",
+            "coord": "D57",
+            "right": "Longitud aprox. (m)",
+            "below": null
+          },
+          {
+            "label": "Longitud aprox. (m)",
+            "coord": "E57",
+            "right": "Observaciones",
+            "below": null
+          },
+          {
+            "label": "Observaciones",
+            "coord": "F57",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Cableados",
+            "coord": "A65",
+            "right": null,
+            "below": "Tipo de señal / uso"
+          },
+          {
+            "label": "Tipo de señal / uso",
+            "coord": "A66",
+            "right": "Tipo de cable ",
+            "below": null
+          },
+          {
+            "label": "Tipo de cable",
+            "coord": "B66",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Sección / pares",
+            "coord": "D66",
+            "right": "Longitud aprox. (m)",
+            "below": null
+          },
+          {
+            "label": "Longitud aprox. (m)",
+            "coord": "E66",
+            "right": "Observaciones",
+            "below": null
+          },
+          {
+            "label": "Observaciones",
+            "coord": "F66",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Tableros eléctricos",
+            "coord": "A73",
+            "right": null,
+            "below": "ID tablero"
+          },
+          {
+            "label": "ID tablero",
+            "coord": "A74",
+            "right": "Tipo ",
+            "below": null
+          },
+          {
+            "label": "Tipo",
+            "coord": "B74",
+            "right": "Uso / Sistema asociado",
+            "below": null
+          },
+          {
+            "label": "Uso / Sistema asociado",
+            "coord": "C74",
+            "right": "Ubicación",
+            "below": null
+          },
+          {
+            "label": "Ubicación",
+            "coord": "D74",
+            "right": "Dimensiones aprox.",
+            "below": null
+          },
+          {
+            "label": "Dimensiones aprox.",
+            "coord": "E74",
+            "right": "Estado (nuevo / existente)",
+            "below": null
+          },
+          {
+            "label": "Estado (nuevo / existente)",
+            "coord": "F74",
+            "right": "Observaciones",
+            "below": null
+          },
+          {
+            "label": "Observaciones",
+            "coord": "G74",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Condiciones de entorno y operación",
+            "coord": "A80",
+            "right": null,
+            "below": "Ambiente:"
+          },
+          {
+            "label": "Ambiente:",
+            "coord": "A81",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Seco",
+            "coord": "B82",
+            "right": null,
+            "below": "Húmedo"
+          },
+          {
+            "label": "Húmedo",
+            "coord": "B83",
+            "right": null,
+            "below": "Lavado frecuente"
+          },
+          {
+            "label": "Lavado frecuente",
+            "coord": "B84",
+            "right": null,
+            "below": "Polvo / grasa"
+          },
+          {
+            "label": "Polvo / grasa",
+            "coord": "B85",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Condiciones especiales:",
+            "coord": "A86",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Industria alimenticia (BPM)",
+            "coord": "B87",
+            "right": null,
+            "below": "Corrosión"
+          },
+          {
+            "label": "Corrosión",
+            "coord": "B88",
+            "right": null,
+            "below": "Vibraciones"
+          },
+          {
+            "label": "Vibraciones",
+            "coord": "B89",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Seguridad y medios auxiliares",
+            "coord": "A90",
+            "right": null,
+            "below": "Elementos de elevación necesarios:"
+          },
+          {
+            "label": "Elementos de elevación necesarios:",
+            "coord": "A91",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Andamio",
+            "coord": "B92",
+            "right": null,
+            "below": "Tijera"
+          },
+          {
+            "label": "Tijera",
+            "coord": "B93",
+            "right": null,
+            "below": "Cigüeña"
+          },
+          {
+            "label": "Cigüeña",
+            "coord": "B94",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Elementos de seguridad especiales requeridos:",
+            "coord": "A95",
+            "right": null,
+            "below": "Riesgos identificados:"
+          },
+          {
+            "label": "Riesgos identificados:",
+            "coord": "A96",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Eléctricos",
+            "coord": "B97",
+            "right": null,
+            "below": "Mecánicos"
+          },
+          {
+            "label": "Mecánicos",
+            "coord": "B98",
+            "right": null,
+            "below": "Operativos"
+          },
+          {
+            "label": "Operativos",
+            "coord": "B99",
+            "right": null,
+            "below": "Otro:"
+          },
+          {
+            "label": "Otro:",
+            "coord": "B100",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Condiciones de ejecución y plazos",
+            "coord": "A101",
+            "right": null,
+            "below": "Fecha necesaria de entrega :"
+          },
+          {
+            "label": "Fecha necesaria de entrega :",
+            "coord": "A102",
+            "right": null,
+            "below": "Ventanas horarias disponibles para trabajar (marcar lo que aplique):"
+          },
+          {
+            "label": "Ventanas horarias disponibles para trabajar (marcar lo que aplique):",
+            "coord": "A103",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Horario laboral estándar",
+            "coord": "B104",
+            "right": null,
+            "below": "Fuera de horario"
+          },
+          {
+            "label": "Fuera de horario",
+            "coord": "B105",
+            "right": null,
+            "below": "Fines de semana"
+          },
+          {
+            "label": "Fines de semana",
+            "coord": "B106",
+            "right": null,
+            "below": "Paradas programadas"
+          },
+          {
+            "label": "Paradas programadas",
+            "coord": "B107",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Restricciones operativas:",
+            "coord": "A108",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "No se puede detener producción",
+            "coord": "B109",
+            "right": null,
+            "below": "Se puede trabajar con producción parcial"
+          },
+          {
+            "label": "Se puede trabajar con producción parcial",
+            "coord": "B110",
+            "right": null,
+            "below": "Se puede detener totalmente"
+          },
+          {
+            "label": "Se puede detener totalmente",
+            "coord": "B111",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Impacto en costos:",
+            "coord": "A112",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Requiere horas extra",
+            "coord": "B113",
+            "right": null,
+            "below": "Requiere trabajos nocturnos"
+          },
+          {
+            "label": "Requiere trabajos nocturnos",
+            "coord": "B114",
+            "right": null,
+            "below": "Detalle / aclaraciones del cliente:"
+          },
+          {
+            "label": "Detalle / aclaraciones del cliente:",
+            "coord": "B115",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Observaciones adicionales:",
+            "coord": "A117",
+            "right": null,
+            "below": null
+          }
+        ],
+        "tables": [],
+        "merged_ranges": [
+          "B100:C100",
+          "F68:G68",
+          "B22:C22",
+          "B115:C115",
+          "B93:C93",
+          "B21:C21",
+          "B67:C67",
+          "B61:C61",
+          "A30:G30",
+          "F70:G70",
+          "B69:C69",
+          "F72:G72",
+          "F71:G71",
+          "A14:G17",
+          "B55:C55",
+          "B64:C64",
+          "B104:C104",
+          "B51:C51",
+          "B63:C63",
+          "B26:C26",
+          "F57:G57",
+          "B106:C106",
+          "B25:C25",
+          "F54:G54",
+          "F63:G63",
+          "B66:C66",
+          "B27:C27",
+          "A49:G49",
+          "B53:C53",
+          "F66:G66",
+          "A1:G1",
+          "F62:G62",
+          "B84:C84",
+          "A65:G65",
+          "F61:G61",
+          "A80:G80",
+          "A12:G12",
+          "B89:C89",
+          "F64:G64",
+          "A5:G5",
+          "B97:C97",
+          "B54:C54",
+          "B72:C72",
+          "B71:C71",
+          "B105:C105",
+          "B58:C58",
+          "A32:G38",
+          "B52:C52",
+          "F53:G53",
+          "B98:C98",
+          "B107:C107",
+          "B60:C60",
+          "F50:G50",
+          "E100:G100",
+          "B57:C57",
+          "B88:C88",
+          "B82:C82",
+          "B19:C19",
+          "B28:C28",
+          "B99:C99",
+          "B83:C83",
+          "B92:C92",
+          "B20:C20",
+          "B85:C85",
+          "B94:C94",
+          "B109:C109",
+          "B47:C47",
+          "B62:C62",
+          "F69:G69",
+          "B59:C59",
+          "B46:C46",
+          "F59:G59",
+          "B70:C70",
+          "F55:G55",
+          "B48:C48",
+          "F51:G51",
+          "B111:C111",
+          "B23:C23",
+          "A73:G73",
+          "B87:C87",
+          "A41:G41",
+          "F58:G58",
+          "A90:G90",
+          "F52:G52",
+          "F67:G67",
+          "B68:C68",
+          "A56:G56",
+          "B114:C114",
+          "F60:G60",
+          "A101:G101",
+          "B50:C50",
+          "B110:C110",
+          "B113:C113"
+        ]
+      }
+    ]
+  },
+  "CUESTIONARIO TRABAJOS SPOT (1).xlsx": {
+    "sheets": [
+      {
+        "title": "Sheet1",
+        "max_row": 142,
+        "max_col": 16384,
+        "labels_with_adj_empty": [
+          {
+            "label": "CUESTIONARIO DE DIAGNÓSTICO – TRABAJOS SPOT",
+            "coord": "A1",
+            "right": null,
+            "below": "Uso:"
+          },
+          {
+            "label": "Primera visita técnica / técnico–comercial",
+            "coord": "B2",
+            "right": null,
+            "below": "PyME industrial / alimenticia"
+          },
+          {
+            "label": "PyME industrial / alimenticia",
+            "coord": "B3",
+            "right": null,
+            "below": "Resolver un problema concreto y acotado, dejando el sistema funcionando de forma segura y estable, sin sobredimensionar el alcance."
+          },
+          {
+            "label": "Objetivo:",
+            "coord": "A4",
+            "right": "Resolver un problema concreto y acotado, dejando el sistema funcionando de forma segura y estable, sin sobredimensionar el alcance.",
+            "below": null
+          },
+          {
+            "label": "Resolver un problema concreto y acotado, dejando el sistema funcionando de forma segura y estable, sin sobredimensionar el alcance.",
+            "coord": "B4",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Datos generales del relevamiento",
+            "coord": "A6",
+            "right": null,
+            "below": "Cliente:"
+          },
+          {
+            "label": "Cliente:",
+            "coord": "A7",
+            "right": null,
+            "below": "Planta / Sitio: "
+          },
+          {
+            "label": "Planta / Sitio:",
+            "coord": "A8",
+            "right": null,
+            "below": "Contacto: "
+          },
+          {
+            "label": "Contacto:",
+            "coord": "A9",
+            "right": null,
+            "below": "Teléfono / WhatsApp: "
+          },
+          {
+            "label": "Teléfono / WhatsApp:",
+            "coord": "A10",
+            "right": null,
+            "below": "Fecha:   "
+          },
+          {
+            "label": "Fecha:",
+            "coord": "A11",
+            "right": null,
+            "below": "Realiza el relevamiento: "
+          },
+          {
+            "label": "Hora:",
+            "coord": "C11",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Realiza el relevamiento:",
+            "coord": "A12",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Descripción inicial del pedido (voz del cliente)",
+            "coord": "A14",
+            "right": null,
+            "below": "Descripción según solicitud del cliente:"
+          },
+          {
+            "label": "Descripción según solicitud del cliente:",
+            "coord": "A15",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Tipo de pedido SPOT (marcar lo que aplique):",
+            "coord": "A19",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Se cortó la luz",
+            "coord": "B20",
+            "right": null,
+            "below": "No arranca un equipo"
+          },
+          {
+            "label": "No arranca un equipo",
+            "coord": "B21",
+            "right": null,
+            "below": "Salta protección / térmica / disyuntor"
+          },
+          {
+            "label": "Salta protección / térmica / disyuntor",
+            "coord": "B22",
+            "right": null,
+            "below": "Sensor / señal que no responde"
+          },
+          {
+            "label": "Sensor / señal que no responde",
+            "coord": "B23",
+            "right": null,
+            "below": "Cable / conexión dañada"
+          },
+          {
+            "label": "Cable / conexión dañada",
+            "coord": "B24",
+            "right": null,
+            "below": "Otro"
+          },
+          {
+            "label": "Otro",
+            "coord": "B25",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Descripción de otro:",
+            "coord": "A26",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Urgencia e impacto real",
+            "coord": "A28",
+            "right": null,
+            "below": "Nivel de urgencia:"
+          },
+          {
+            "label": "Nivel de urgencia:",
+            "coord": "A29",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Inmediato (producción detenida)",
+            "coord": "B30",
+            "right": null,
+            "below": "Alto (riesgo de parada)"
+          },
+          {
+            "label": "Alto (riesgo de parada)",
+            "coord": "B31",
+            "right": null,
+            "below": "Medio (se puede operar parcialmente)"
+          },
+          {
+            "label": "Medio (se puede operar parcialmente)",
+            "coord": "B32",
+            "right": null,
+            "below": "Bajo (mejora / preventivo informal)"
+          },
+          {
+            "label": "Bajo (mejora / preventivo informal)",
+            "coord": "B33",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Impacto en la operación:",
+            "coord": "A35",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Producción parada",
+            "coord": "B36",
+            "right": null,
+            "below": "Producción reducida"
+          },
+          {
+            "label": "Producción reducida",
+            "coord": "B37",
+            "right": null,
+            "below": "Molestia operativa"
+          },
+          {
+            "label": "Molestia operativa",
+            "coord": "B38",
+            "right": null,
+            "below": "Riesgo de seguridad"
+          },
+          {
+            "label": "Riesgo de seguridad",
+            "coord": "B39",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Identificación del sistema / equipo involucrado",
+            "coord": "A43",
+            "right": null,
+            "below": "Proceso / Línea: "
+          },
+          {
+            "label": "Proceso / Línea:",
+            "coord": "A44",
+            "right": null,
+            "below": "Sistema afectado: "
+          },
+          {
+            "label": "Sistema afectado:",
+            "coord": "A45",
+            "right": null,
+            "below": "Tipo de sistema (marcar lo que aplique):"
+          },
+          {
+            "label": "Tipo de sistema (marcar lo que aplique):",
+            "coord": "A46",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Eléctricos",
+            "coord": "B47",
+            "right": null,
+            "below": "Mecánicos"
+          },
+          {
+            "label": "Mecánicos",
+            "coord": "B48",
+            "right": null,
+            "below": "Control simple"
+          },
+          {
+            "label": "Control simple",
+            "coord": "B49",
+            "right": null,
+            "below": "Infraestructura"
+          },
+          {
+            "label": "Infraestructura",
+            "coord": "B50",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Estado actual del sistema:",
+            "coord": "A53",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Fuera de servicio",
+            "coord": "B54",
+            "right": null,
+            "below": "Funciona intermitente"
+          },
+          {
+            "label": "Funciona intermitente",
+            "coord": "B55",
+            "right": null,
+            "below": "Funciona con bypass / solución provisoria"
+          },
+          {
+            "label": "Funciona con bypass / solución provisoria",
+            "coord": "B56",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Qué pasó antes del problema",
+            "coord": "A60",
+            "right": null,
+            "below": "Evento previo identificado:"
+          },
+          {
+            "label": "Evento previo identificado:",
+            "coord": "A61",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Corte de energía",
+            "coord": "B62",
+            "right": null,
+            "below": "Trabajo de mantenimiento"
+          },
+          {
+            "label": "Trabajo de mantenimiento",
+            "coord": "B63",
+            "right": null,
+            "below": "Cambio de equipo"
+          },
+          {
+            "label": "Cambio de equipo",
+            "coord": "B64",
+            "right": null,
+            "below": "Limpieza / lavado"
+          },
+          {
+            "label": "Limpieza / lavado",
+            "coord": "B65",
+            "right": null,
+            "below": "No se sabe"
+          },
+          {
+            "label": "No se sabe",
+            "coord": "B66",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Descripción preliminar:",
+            "coord": "A67",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Diagnóstico técnico preliminar",
+            "coord": "A70",
+            "right": null,
+            "below": "Causa probable (Hipótesis de causa, no solución definitiva):"
+          },
+          {
+            "label": "Causa probable (Hipótesis de causa, no solución definitiva):",
+            "coord": "A71",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Tipo de intervención requerida:",
+            "coord": "A75",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Ajuste / reconexión",
+            "coord": "B76",
+            "right": null,
+            "below": "Reemplazo puntual"
+          },
+          {
+            "label": "Reemplazo puntual",
+            "coord": "B77",
+            "right": null,
+            "below": "Reparación menor"
+          },
+          {
+            "label": "Reparación menor",
+            "coord": "B78",
+            "right": null,
+            "below": "Corrección eléctrica básica"
+          },
+          {
+            "label": "Corrección eléctrica básica",
+            "coord": "B79",
+            "right": null,
+            "below": "A confirmar"
+          },
+          {
+            "label": "A confirmar",
+            "coord": "B80",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Resultado esperado del trabajo SPOT",
+            "coord": "A82",
+            "right": null,
+            "below": "Resultado esperado:"
+          },
+          {
+            "label": "Resultado esperado:",
+            "coord": "A83",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "El cliente entiende que:",
+            "coord": "A88",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Es una solución puntual",
+            "coord": "B89",
+            "right": null,
+            "below": "No incluye mejoras estructurales"
+          },
+          {
+            "label": "No incluye mejoras estructurales",
+            "coord": "B90",
+            "right": null,
+            "below": "Puede requerir un proyecto posterior"
+          },
+          {
+            "label": "Puede requerir un proyecto posterior",
+            "coord": "B91",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Riesgos y seguridad",
+            "coord": "A93",
+            "right": null,
+            "below": "Riesgos detectados:"
+          },
+          {
+            "label": "Riesgos detectados:",
+            "coord": "A94",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Eléctricos",
+            "coord": "B95",
+            "right": null,
+            "below": "Mecánicos"
+          },
+          {
+            "label": "Mecánicos",
+            "coord": "B96",
+            "right": null,
+            "below": "Operativos"
+          },
+          {
+            "label": "Operativos",
+            "coord": "B97",
+            "right": null,
+            "below": "Ninguno relevante"
+          },
+          {
+            "label": "Ninguno relevante",
+            "coord": "B98",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Medidas mínimas a aplicar:",
+            "coord": "A99",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Condiciones de entorno y operación",
+            "coord": "A102",
+            "right": null,
+            "below": "Ambiente:"
+          },
+          {
+            "label": "Ambiente:",
+            "coord": "A103",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Seco",
+            "coord": "B104",
+            "right": null,
+            "below": "Húmedo"
+          },
+          {
+            "label": "Húmedo",
+            "coord": "B105",
+            "right": null,
+            "below": "Lavado frecuente"
+          },
+          {
+            "label": "Lavado frecuente",
+            "coord": "B106",
+            "right": null,
+            "below": "Polvo / grasa"
+          },
+          {
+            "label": "Polvo / grasa",
+            "coord": "B107",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Condiciones especiales:",
+            "coord": "A108",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Industria alimenticia (BPM)",
+            "coord": "B109",
+            "right": null,
+            "below": "Corrosión"
+          },
+          {
+            "label": "Corrosión",
+            "coord": "B110",
+            "right": null,
+            "below": "Vibraciones"
+          },
+          {
+            "label": "Vibraciones",
+            "coord": "B111",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Medios auxiliares",
+            "coord": "A112",
+            "right": null,
+            "below": "Elementos de elevación necesarios:"
+          },
+          {
+            "label": "Elementos de elevación necesarios:",
+            "coord": "A113",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Andamio",
+            "coord": "B114",
+            "right": null,
+            "below": "Tijera"
+          },
+          {
+            "label": "Tijera",
+            "coord": "B115",
+            "right": null,
+            "below": "Cigüeña"
+          },
+          {
+            "label": "Cigüeña",
+            "coord": "B116",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Elementos de seguridad especiales requeridos:",
+            "coord": "A117",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Condiciones de ejecución y plazos",
+            "coord": "A119",
+            "right": null,
+            "below": "Fecha necesaria de entrega :"
+          },
+          {
+            "label": "Fecha necesaria de entrega :",
+            "coord": "A120",
+            "right": null,
+            "below": "Ventanas horarias disponibles para trabajar (marcar lo que aplique):"
+          },
+          {
+            "label": "Ventanas horarias disponibles para trabajar (marcar lo que aplique):",
+            "coord": "A121",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Horario laboral estándar",
+            "coord": "B122",
+            "right": null,
+            "below": "Fuera de horario"
+          },
+          {
+            "label": "Fuera de horario",
+            "coord": "B123",
+            "right": null,
+            "below": "Fines de semana"
+          },
+          {
+            "label": "Fines de semana",
+            "coord": "B124",
+            "right": null,
+            "below": "Paradas programadas"
+          },
+          {
+            "label": "Paradas programadas",
+            "coord": "B125",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Restricciones operativas:",
+            "coord": "A126",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "No se puede detener producción",
+            "coord": "B127",
+            "right": null,
+            "below": "Se puede trabajar con producción parcial"
+          },
+          {
+            "label": "Se puede trabajar con producción parcial",
+            "coord": "B128",
+            "right": null,
+            "below": "Se puede detener totalmente"
+          },
+          {
+            "label": "Se puede detener totalmente",
+            "coord": "B129",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Impacto en costos:",
+            "coord": "A130",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Requiere horas extra",
+            "coord": "B131",
+            "right": null,
+            "below": "Requiere trabajos nocturnos"
+          },
+          {
+            "label": "Requiere trabajos nocturnos",
+            "coord": "B132",
+            "right": null,
+            "below": "Detalle / aclaraciones del cliente:"
+          },
+          {
+            "label": "Detalle / aclaraciones del cliente:",
+            "coord": "B133",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Observaciones adicionales:",
+            "coord": "A135",
+            "right": null,
+            "below": null
+          }
+        ],
+        "tables": [],
+        "merged_ranges": [
+          "B91:C91",
+          "I89:J89",
+          "B22:C22",
+          "B115:C115",
+          "B31:C31",
+          "A28:G28",
+          "B77:C77",
+          "B21:C21",
+          "B38:C38",
+          "B78:C78",
+          "F72:G72",
+          "B127:C127",
+          "F71:G71",
+          "B49:C49",
+          "B55:C55",
+          "B24:C24",
+          "B64:C64",
+          "B33:C33",
+          "B104:C104",
+          "B51:C51",
+          "B32:C32",
+          "B63:C63",
+          "B26:C26",
+          "B106:C106",
+          "B129:C129",
+          "B25:C25",
+          "B90:C90",
+          "B66:C66",
+          "B131:C131",
+          "B27:C27",
+          "F74:G74",
+          "A93:G93",
+          "A102:G102",
+          "B132:C132",
+          "F75:G75",
+          "A119:G119",
+          "A1:G1",
+          "B116:C116",
+          "B37:C37",
+          "B80:C80",
+          "B95:C95",
+          "B89:C89",
+          "B79:C79",
+          "B97:C97",
+          "F73:G73",
+          "A14:G14",
+          "B54:C54",
+          "B125:C125",
+          "B72:C72",
+          "B122:C122",
+          "A43:G43",
+          "B56:C56",
+          "B96:C96",
+          "B105:C105",
+          "B52:C52",
+          "B98:C98",
+          "B107:C107",
+          "A82:G82",
+          "A60:G60",
+          "A6:G6",
+          "B34:C34",
+          "M89:N89",
+          "B92:C92",
+          "B30:C30",
+          "F92:G92",
+          "B124:C124",
+          "B20:C20",
+          "B76:C76",
+          "B133:C133",
+          "B109:C109",
+          "B47:C47",
+          "B62:C62",
+          "A112:G112",
+          "B39:C39",
+          "B48:C48",
+          "B111:C111",
+          "B23:C23",
+          "B73:C73",
+          "B87:C87",
+          "A70:G70",
+          "B128:C128",
+          "B65:C65",
+          "B74:C74",
+          "B114:C114",
+          "B123:C123",
+          "B36:C36",
+          "B50:C50",
+          "B110:C110"
+        ]
+      }
+    ]
+  },
+  "CUESTIONARIO SERVICIOS DE MANTENIMIENTO INTEGRAL (1).xlsx": {
+    "sheets": [
+      {
+        "title": "Sheet1",
+        "max_row": 145,
+        "max_col": 16384,
+        "labels_with_adj_empty": [
+          {
+            "label": "CUESTIONARIO DE DIAGNÓSTICO – SERVICIOS DE MANTENIMIENTO INTEGRAL",
+            "coord": "A1",
+            "right": null,
+            "below": "Uso:"
+          },
+          {
+            "label": "Primera visita técnica / técnico–comercial",
+            "coord": "B2",
+            "right": null,
+            "below": "PyME industrial"
+          },
+          {
+            "label": "PyME industrial",
+            "coord": "B3",
+            "right": null,
+            "below": "Definir un servicio de mantenimiento integral (planificado + correctivo) realista, ejecutable y escalable, alineado a la operación del cliente."
+          },
+          {
+            "label": "Objetivo:",
+            "coord": "A4",
+            "right": "Definir un servicio de mantenimiento integral (planificado + correctivo) realista, ejecutable y escalable, alineado a la operación del cliente.",
+            "below": null
+          },
+          {
+            "label": "Definir un servicio de mantenimiento integral (planificado + correctivo) realista, ejecutable y escalable, alineado a la operación del cliente.",
+            "coord": "B4",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Datos generales del relevamiento",
+            "coord": "A6",
+            "right": null,
+            "below": "Cliente:"
+          },
+          {
+            "label": "Cliente:",
+            "coord": "A7",
+            "right": null,
+            "below": "Planta / Sitio: "
+          },
+          {
+            "label": "Planta / Sitio:",
+            "coord": "A8",
+            "right": null,
+            "below": "Contacto: "
+          },
+          {
+            "label": "Contacto:",
+            "coord": "A9",
+            "right": null,
+            "below": "Teléfono / WhatsApp: "
+          },
+          {
+            "label": "Teléfono / WhatsApp:",
+            "coord": "A10",
+            "right": null,
+            "below": "Fecha:   "
+          },
+          {
+            "label": "Fecha:",
+            "coord": "A11",
+            "right": null,
+            "below": "Realiza el relevamiento: "
+          },
+          {
+            "label": "Hora:",
+            "coord": "C11",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Realiza el relevamiento:",
+            "coord": "A12",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Descripción inicial del pedido (voz del cliente)",
+            "coord": "A14",
+            "right": null,
+            "below": "¿Por qué nos contactan para mantenimiento?"
+          },
+          {
+            "label": "¿Por qué nos contactan para mantenimiento?",
+            "coord": "A15",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Muchas fallas / paradas",
+            "coord": "B16",
+            "right": null,
+            "below": "Falta de orden"
+          },
+          {
+            "label": "Falta de orden",
+            "coord": "B17",
+            "right": null,
+            "below": "Dependencia de terceros"
+          },
+          {
+            "label": "Dependencia de terceros",
+            "coord": "B18",
+            "right": null,
+            "below": "Crecimiento de la planta"
+          },
+          {
+            "label": "Crecimiento de la planta",
+            "coord": "B19",
+            "right": null,
+            "below": "Requisito interno / auditoría"
+          },
+          {
+            "label": "Requisito interno / auditoría",
+            "coord": "B20",
+            "right": null,
+            "below": "Otro"
+          },
+          {
+            "label": "Otro",
+            "coord": "B21",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Descripción breve del motivo:",
+            "coord": "A23",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Alcance general esperado del servicio",
+            "coord": "A28",
+            "right": null,
+            "below": "El cliente espera que el servicio cubra:"
+          },
+          {
+            "label": "El cliente espera que el servicio cubra:",
+            "coord": "A29",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Eléctricos",
+            "coord": "B30",
+            "right": null,
+            "below": "Mecánicos"
+          },
+          {
+            "label": "Mecánicos",
+            "coord": "B31",
+            "right": null,
+            "below": "Control / automatización"
+          },
+          {
+            "label": "Control / automatización",
+            "coord": "B32",
+            "right": null,
+            "below": "Infraestructura"
+          },
+          {
+            "label": "Infraestructura",
+            "coord": "B33",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Tipo de servicio esperado:",
+            "coord": "A34",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Preventivo",
+            "coord": "B35",
+            "right": null,
+            "below": "Predictivo"
+          },
+          {
+            "label": "Predictivo",
+            "coord": "B36",
+            "right": null,
+            "below": "Correctivo"
+          },
+          {
+            "label": "Correctivo",
+            "coord": "B37",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Descripción del servicio:",
+            "coord": "A38",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Organización actual del mantenimiento",
+            "coord": "A40",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "¿Hay personal interno de mantenimiento?",
+            "coord": "A42",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Si",
+            "coord": "B43",
+            "right": null,
+            "below": "No "
+          },
+          {
+            "label": "No",
+            "coord": "B44",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Si hay personal interno:",
+            "coord": "A45",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Resuelve la mayoría de los problemas",
+            "coord": "B46",
+            "right": null,
+            "below": "Solo tareas básicas"
+          },
+          {
+            "label": "Solo tareas básicas",
+            "coord": "B47",
+            "right": null,
+            "below": "Está sobrepasado"
+          },
+          {
+            "label": "Está sobrepasado",
+            "coord": "B48",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "¿Cómo se resuelven hoy las fallas?",
+            "coord": "A49",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Se arregla cuando se rompe",
+            "coord": "B50",
+            "right": null,
+            "below": "Se llama a distintos proveedores"
+          },
+          {
+            "label": "Se llama a distintos proveedores",
+            "coord": "B51",
+            "right": null,
+            "below": "Se improvisa"
+          },
+          {
+            "label": "Se improvisa",
+            "coord": "B52",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Equipos y sistemas críticos (priorización)",
+            "coord": "A54",
+            "right": null,
+            "below": "Listado de equipos que:"
+          },
+          {
+            "label": "Listado de equipos que:",
+            "coord": "A55",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "se rompen seguido",
+            "coord": "B56",
+            "right": null,
+            "below": "detienen producción"
+          },
+          {
+            "label": "detienen producción",
+            "coord": "B57",
+            "right": null,
+            "below": "generan mayor preocupación"
+          },
+          {
+            "label": "generan mayor preocupación",
+            "coord": "B58",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Equipo / Sistema",
+            "coord": "A60",
+            "right": "Sector",
+            "below": null
+          },
+          {
+            "label": "Sector",
+            "coord": "B60",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Tipo (E/M/C)",
+            "coord": "D60",
+            "right": "Impacto si falla (Alto/Medio/Bajo)",
+            "below": null
+          },
+          {
+            "label": "Impacto si falla (Alto/Medio/Bajo)",
+            "coord": "E60",
+            "right": "Observaciones",
+            "below": null
+          },
+          {
+            "label": "Observaciones",
+            "coord": "F60",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Mantenimiento correctivo actual (relevamiento rápido)",
+            "coord": "A68",
+            "right": null,
+            "below": "Problemas que se repiten con frecuencia:"
+          },
+          {
+            "label": "Problemas que se repiten con frecuencia:",
+            "coord": "A69",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Cuando ocurre una falla:",
+            "coord": "A73",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Se detiene producción",
+            "coord": "B74",
+            "right": null,
+            "below": "Se sigue como se puede"
+          },
+          {
+            "label": "Se sigue como se puede",
+            "coord": "B75",
+            "right": null,
+            "below": "Se hace un arreglo provisorio"
+          },
+          {
+            "label": "Se hace un arreglo provisorio",
+            "coord": "B76",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Tiempo típico de resolución:",
+            "coord": "A77",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Menos de 1 hora",
+            "coord": "B78",
+            "right": null,
+            "below": "Varias horas"
+          },
+          {
+            "label": "Varias horas",
+            "coord": "B79",
+            "right": null,
+            "below": "Un día o más"
+          },
+          {
+            "label": "Un día o más",
+            "coord": "B80",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Mantenimiento preventivo / predictivo existente",
+            "coord": "A82",
+            "right": null,
+            "below": "¿Se realiza algún tipo de mantenimiento preventivo?"
+          },
+          {
+            "label": "¿Se realiza algún tipo de mantenimiento preventivo?",
+            "coord": "A83",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Sí, informal",
+            "coord": "B84",
+            "right": null,
+            "below": "Sí, planificado"
+          },
+          {
+            "label": "Sí, planificado",
+            "coord": "B85",
+            "right": null,
+            "below": "No "
+          },
+          {
+            "label": "No",
+            "coord": "B86",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Tiempo típico de resolución:",
+            "coord": "A87",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Limpiezas",
+            "coord": "B88",
+            "right": null,
+            "below": "Ajustes"
+          },
+          {
+            "label": "Ajustes",
+            "coord": "B89",
+            "right": null,
+            "below": "Revisiones eléctricas"
+          },
+          {
+            "label": "Revisiones eléctricas",
+            "coord": "B90",
+            "right": null,
+            "below": "Lubricaciones"
+          },
+          {
+            "label": "Lubricaciones",
+            "coord": "B91",
+            "right": null,
+            "below": "Otro"
+          },
+          {
+            "label": "Otro",
+            "coord": "B92",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Observaciones:",
+            "coord": "A93",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Riesgos y seguridad",
+            "coord": "A96",
+            "right": null,
+            "below": "Riesgos detectados:"
+          },
+          {
+            "label": "Riesgos detectados:",
+            "coord": "A97",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Eléctricos",
+            "coord": "B98",
+            "right": null,
+            "below": "Mecánicos"
+          },
+          {
+            "label": "Mecánicos",
+            "coord": "B99",
+            "right": null,
+            "below": "Operativos"
+          },
+          {
+            "label": "Operativos",
+            "coord": "B100",
+            "right": null,
+            "below": "Ninguno relevante"
+          },
+          {
+            "label": "Ninguno relevante",
+            "coord": "B101",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Medidas mínimas a aplicar:",
+            "coord": "A102",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Modalidad del servicio",
+            "coord": "A105",
+            "right": null,
+            "below": "Modalidad preferida:"
+          },
+          {
+            "label": "Modalidad preferida:",
+            "coord": "A106",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Visitas programadas",
+            "coord": "B107",
+            "right": null,
+            "below": "Bolsa de horas"
+          },
+          {
+            "label": "Bolsa de horas",
+            "coord": "B108",
+            "right": null,
+            "below": "Correctivos a demanda"
+          },
+          {
+            "label": "Correctivos a demanda",
+            "coord": "B109",
+            "right": null,
+            "below": "Combinación"
+          },
+          {
+            "label": "Combinación",
+            "coord": "B110",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Frecuencia estimada:",
+            "coord": "A111",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Semanal",
+            "coord": "B112",
+            "right": null,
+            "below": "Quincenal"
+          },
+          {
+            "label": "Quincenal",
+            "coord": "B113",
+            "right": null,
+            "below": "Mensual"
+          },
+          {
+            "label": "Mensual",
+            "coord": "B114",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Medios auxiliares",
+            "coord": "A115",
+            "right": null,
+            "below": "Elementos de elevación necesarios:"
+          },
+          {
+            "label": "Elementos de elevación necesarios:",
+            "coord": "A116",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Andamio",
+            "coord": "B117",
+            "right": null,
+            "below": "Tijera"
+          },
+          {
+            "label": "Tijera",
+            "coord": "B118",
+            "right": null,
+            "below": "Cigüeña"
+          },
+          {
+            "label": "Cigüeña",
+            "coord": "B119",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Elementos de seguridad especiales requeridos:",
+            "coord": "A120",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Condiciones de ejecución y plazos",
+            "coord": "A122",
+            "right": null,
+            "below": "Inicio de los trabajos:"
+          },
+          {
+            "label": "Inicio de los trabajos:",
+            "coord": "A123",
+            "right": null,
+            "below": "Ventanas horarias disponibles para trabajar (marcar lo que aplique):"
+          },
+          {
+            "label": "Ventanas horarias disponibles para trabajar (marcar lo que aplique):",
+            "coord": "A124",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Horario laboral estándar",
+            "coord": "B125",
+            "right": null,
+            "below": "Fuera de horario"
+          },
+          {
+            "label": "Fuera de horario",
+            "coord": "B126",
+            "right": null,
+            "below": "Fines de semana"
+          },
+          {
+            "label": "Fines de semana",
+            "coord": "B127",
+            "right": null,
+            "below": "Paradas programadas"
+          },
+          {
+            "label": "Paradas programadas",
+            "coord": "B128",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Restricciones operativas:",
+            "coord": "A129",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "No se puede detener producción",
+            "coord": "B130",
+            "right": null,
+            "below": "Se puede trabajar con producción parcial"
+          },
+          {
+            "label": "Se puede trabajar con producción parcial",
+            "coord": "B131",
+            "right": null,
+            "below": "Se puede detener totalmente"
+          },
+          {
+            "label": "Se puede detener totalmente",
+            "coord": "B132",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Impacto en costos:",
+            "coord": "A133",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Requiere horas extra",
+            "coord": "B134",
+            "right": null,
+            "below": "Requiere trabajos nocturnos"
+          },
+          {
+            "label": "Requiere trabajos nocturnos",
+            "coord": "B135",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Detalle / aclaraciones del cliente:",
+            "coord": "A136",
+            "right": null,
+            "below": null
+          },
+          {
+            "label": "Observaciones adicionales:",
+            "coord": "A138",
+            "right": null,
+            "below": null
+          }
+        ],
+        "tables": [],
+        "merged_ranges": [
+          "B91:C91",
+          "B100:C100",
+          "I89:J89",
+          "B31:C31",
+          "A68:G68",
+          "A28:G28",
+          "B77:C77",
+          "B21:C21",
+          "B86:C86",
+          "B61:C61",
+          "B101:C101",
+          "F70:G70",
+          "B78:C78",
+          "B112:C112",
+          "F72:G72",
+          "B127:C127",
+          "F71:G71",
+          "D136:G136",
+          "B64:C64",
+          "B33:C33",
+          "B51:C51",
+          "A105:G105",
+          "B32:C32",
+          "B63:C63",
+          "B35:C35",
+          "B16:C16",
+          "B90:C90",
+          "F63:G63",
+          "B66:C66",
+          "B131:C131",
+          "B18:C18",
+          "A115:G115",
+          "F83:G83",
+          "B130:C130",
+          "B117:C117",
+          "F94:G94",
+          "B132:C132",
+          "A136:B136",
+          "F66:G66",
+          "B119:C119",
+          "A1:G1",
+          "F62:G62",
+          "B37:C37",
+          "B84:C84",
+          "B118:C118",
+          "F61:G61",
+          "B80:C80",
+          "B95:C95",
+          "B89:C89",
+          "B79:C79",
+          "F64:G64",
+          "F73:G73",
+          "A14:G14",
+          "B125:C125",
+          "B72:C72",
+          "B134:C134",
+          "A96:G96",
+          "B56:C56",
+          "B71:C71",
+          "B43:C43",
+          "B58:C58",
+          "B52:C52",
+          "A40:G40",
+          "B98:C98",
+          "B107:C107",
+          "B60:C60",
+          "A82:G82",
+          "B17:C17",
+          "B57:C57",
+          "B88:C88",
+          "B44:C44",
+          "A6:G6",
+          "B19:C19",
+          "M89:N89",
+          "B99:C99",
+          "B108:C108",
+          "F93:G93",
+          "B92:C92",
+          "B30:C30",
+          "F92:G92",
+          "B20:C20",
+          "B76:C76",
+          "B85:C85",
+          "B94:C94",
+          "B126:C126",
+          "B75:C75",
+          "B135:C135",
+          "B109:C109",
+          "B47:C47",
+          "B62:C62",
+          "F69:G69",
+          "A122:G122",
+          "F65:G65",
+          "B46:C46",
+          "B70:C70",
+          "B48:C48",
+          "F95:G95",
+          "B128:C128",
+          "A54:G54",
+          "B65:C65",
+          "B74:C74",
+          "B114:C114",
+          "F60:G60",
+          "B36:C36",
+          "B50:C50",
+          "B110:C110",
+          "B113:C113"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Editor de Mapeo - PROYECTOS ELECTROMECÁNICOS</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Editor de Mapeo — PROYECTOS ELECTROMECÁNICOS</h1>
+    <p class="muted">Carga: <code>candidate_mapping_PROYECTOS_ELECTROMECANICOS.json</code>. Edita campos y presiona <strong>Guardar</strong>.</p>
+
+    <div id="status" class="status">Cargando mapeo…</div>
+
+    <table id="mapping-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Sheet</th>
+          <th>Label</th>
+          <th>Label Coord</th>
+          <th>Target Coord</th>
+          <th>Direction</th>
+          <th>Sample Value</th>
+          <th>Type</th>
+          <th>Aprobado</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="controls">
+      <button id="saveBtn">Guardar</button>
+      <button id="downloadBtn">Descargar JSON</button>
+    </div>
+
+    <pre id="raw" class="raw"></pre>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
